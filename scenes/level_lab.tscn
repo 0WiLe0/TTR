@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://77uwdm6fkie3"]
+
+[ext_resource type="Script" uid="uid://bkho0li4faa5h" path="res://scripts/level_lab.gd" id="1_lab"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="Script" uid="uid://co3souffv83ey" path="res://scripts/ref/reference_hud.gd" id="3_hud"]
+[ext_resource type="PackedScene" path="res://maps/map_test.glb" id="4_map"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
+sky_top_color = Color(0.045, 0.06, 0.09, 1)
+sky_horizon_color = Color(0.36, 0.3, 0.24, 1)
+sky_curve = 0.12
+ground_bottom_color = Color(0.03, 0.03, 0.035, 1)
+ground_horizon_color = Color(0.16, 0.14, 0.12, 1)
+sun_angle_max = 12.0
+
+[sub_resource type="Sky" id="Sky_sky"]
+sky_material = SubResource("ProceduralSkyMaterial_sky")
+
+[sub_resource type="Environment" id="Environment_env"]
+background_mode = 2
+sky = SubResource("Sky_sky")
+ambient_light_source = 3
+ambient_light_energy = 0.85
+tonemap_mode = 2
+tonemap_exposure = 0.92
+ssao_enabled = true
+ssao_radius = 1.4
+ssao_intensity = 1.05
+glow_enabled = true
+glow_intensity = 0.35
+glow_strength = 0.55
+glow_bloom = 0.06
+fog_enabled = true
+fog_light_color = Color(0.5, 0.53, 0.58, 1)
+fog_density = 0.0032
+fog_aerial_perspective = 0.35
+fog_sky_affect = 0.45
+
+[node name="LevelLab" type="Node3D" unique_id=500196336]
+script = ExtResource("1_lab")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=613560836]
+environment = SubResource("Environment_env")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=1703365454]
+transform = Transform3D(0.6156615, -0.36994863, 0.6957722, 0, 0.88294756, 0.46947157, -0.7880108, -0.28903556, 0.5435968, 0, 0, 0)
+light_color = Color(1, 0.9, 0.78, 1)
+light_energy = 0.95
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 1.15
+shadow_opacity = 0.82
+directional_shadow_max_distance = 160.0
+
+[node name="Fill" type="DirectionalLight3D" parent="." unique_id=237434247]
+transform = Transform3D(-0.76604444, 0.13364306, -0.62874115, 0, 0.9781476, 0.20791169, 0.64278764, 0.1592696, -0.74930453, 0, 0, 0)
+light_color = Color(0.62, 0.72, 0.85, 1)
+light_energy = 0.22
+
+[node name="Spawn" type="Marker3D" parent="." unique_id=432808240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.32, 214.2, 152.32)
+
+[node name="LookTarget" type="Marker3D" parent="." unique_id=1954897944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 216, 152.32)
+
+[node name="Map" parent="." instance=ExtResource("4_map")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+
+[node name="Player" parent="." unique_id=2039134601 instance=ExtResource("2_player")]
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=407678758]
+script = ExtResource("3_hud")

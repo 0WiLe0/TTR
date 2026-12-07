@@ -1,0 +1,207 @@
+{
+  "blend_validate": {
+    "validate_repaired_something": true,
+    "boundary_edges": 6,
+    "nonmanifold_edges": 12,
+    "groups": [],
+    "group_counts": {
+      "Shoulder_L": 126,
+      "Elbow_L": 18,
+      "Hand_L": 114,
+      "Pelvis": 19,
+      "Knee_L": 7,
+      "Shoulder_R": 91,
+      "Elbow_R": 18,
+      "Hand_R": 112,
+      "Knee_R": 4
+    }
+  },
+  "glb": {
+    "label": "glb",
+    "objects": [
+      "Character:MESH"
+    ],
+    "armatures": [],
+    "meshes": [
+      {
+        "name": "Character",
+        "verts": 19260,
+        "polygons": 19997,
+        "triangles": 19997,
+        "uvs": [
+          "UVMap"
+        ],
+        "materials": [
+          "tripo_material_bc5bab8a-5dd1-4db4-a67e-f831692e4707"
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "groups": []
+      }
+    ],
+    "triangles": 19997,
+    "vertices": 19260,
+    "bbox_min": [
+      -0.7631399631500244,
+      -0.1870059221982956,
+      -7.86606251494959e-05
+    ],
+    "bbox_max": [
+      0.7632180452346802,
+      0.18722495436668396,
+      1.800662875175476
+    ],
+    "world_size": [
+      1.5263580083847046,
+      0.37423087656497955,
+      1.8007415358006256
+    ],
+    "height_z": 1.8007415358006256,
+    "images": [
+      {
+        "name": "Color_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+        "size": [
+          4096,
+          4096
+        ],
+        "colorspace": "sRGB",
+        "packed": true
+      },
+      {
+        "name": "NormalGL_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+        "size": [
+          4096,
+          4096
+        ],
+        "colorspace": "Non-Color",
+        "packed": true
+      },
+      {
+        "name": "ORM_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+        "size": [
+          4096,
+          4096
+        ],
+        "colorspace": "Non-Color",
+        "packed": true
+      }
+    ],
+    "materials": [
+      {
+        "name": "tripo_material_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+        "images": [
+          "Color_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+          "ORM_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+          "NormalGL_bc5bab8a-5dd1-4db4-a67e-f831692e4707"
+        ],
+        "links": [
+          "TEX_IMAGE:Image Texture->Base Color",
+          "SEPARATE_COLOR:Separate Color->Metallic",
+          "SEPARATE_COLOR:Separate Color->Roughness",
+          "NORMAL_MAP:Normal Map->Normal"
+        ]
+      }
+    ]
+  },
+  "fbx": {
+    "label": "fbx",
+    "objects": [
+      "Character:MESH"
+    ],
+    "armatures": [],
+    "meshes": [
+      {
+        "name": "Character",
+        "verts": 9976,
+        "polygons": 19997,
+        "triangles": 19997,
+        "uvs": [
+          "UVMap"
+        ],
+        "materials": [
+          "tripo_material_bc5bab8a-5dd1-4db4-a67e-f831692e4707"
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          1.570796,
+          -0.0,
+          0.0
+        ],
+        "groups": []
+      }
+    ],
+    "triangles": 19997,
+    "vertices": 9976,
+    "bbox_min": [
+      -0.7631399631500244,
+      -0.1870059221982956,
+      -7.867476233514026e-05
+    ],
+    "bbox_max": [
+      0.7632180452346802,
+      0.1872250884771347,
+      1.800662875175476
+    ],
+    "world_size": [
+      1.5263580083847046,
+      0.3742310106754303,
+      1.8007415499378112
+    ],
+    "height_z": 1.8007415499378112,
+    "images": [
+      {
+        "name": "Color_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+        "size": [
+          4096,
+          4096
+        ],
+        "colorspace": "sRGB",
+        "packed": true
+      },
+      {
+        "name": "NormalGL_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+        "size": [
+          4096,
+          4096
+        ],
+        "colorspace": "Non-Color",
+        "packed": true
+      }
+    ],
+    "materials": [
+      {
+        "name": "tripo_material_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+        "images": [
+          "Color_bc5bab8a-5dd1-4db4-a67e-f831692e4707",
+          "NormalGL_bc5bab8a-5dd1-4db4-a67e-f831692e4707"
+        ],
+        "links": [
+          "TEX_IMAGE:Image Texture->Base Color",
+          "NORMAL_MAP:Normal Map->Normal"
+        ]
+      }
+    ]
+  }
+}

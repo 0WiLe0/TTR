@@ -1,0 +1,20 @@
+{
+  "mappings": {
+    "daot/mixin/FallDamageMixin": {
+      "causeFallDamage": "Lnet/minecraft/class_1309;method_5747(FFLnet/minecraft/class_1282;)Z"
+    },
+    "daot/mixin/GameRendererMixin": {
+      "bobHurt": "Lnet/minecraft/class_757;method_3198(Lnet/minecraft/class_4587;F)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "daot/mixin/FallDamageMixin": {
+        "causeFallDamage": "Lnet/minecraft/class_1309;method_5747(FFLnet/minecraft/class_1282;)Z"
+      },
+      "daot/mixin/GameRendererMixin": {
+        "bobHurt": "Lnet/minecraft/class_757;method_3198(Lnet/minecraft/class_4587;F)V"
+      }
+    }
+  }
+}

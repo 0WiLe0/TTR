@@ -1,0 +1,28 @@
+{
+  "kind": "static mathematical verification; no gameplay trace",
+  "passed": 14,
+  "checks": [
+    "boost reaches clamp after 17 calls",
+    "80 decay calls are effectively zero but double residual retained",
+    "81st decay call clamps exact zero",
+    "boost orbital O",
+    "boost orbit radial P",
+    "boost dual P",
+    "expanded dual equation matches original lerp",
+    "yaw transform 0.000000",
+    "yaw transform 1.570796",
+    "yaw transform 3.141593",
+    "normal 500 gas lifetime",
+    "boost discrete depletion interval",
+    "constant-direction limit is a derived recurrence, not cap",
+    "100 block rope midpoint sag"
+  ],
+  "values": {
+    "decay_residual_after_80": 1.4606371667724716e-15,
+    "xz_retention": 0.8918000257015228,
+    "y_retention": 0.9604000186920166,
+    "ideal_single_horizontal_limit_blocks_per_tick": 1.1090575647363048,
+    "ideal_single_horizontal_limit_blocks_per_second": 22.181151294726096,
+    "bend_half_life_frames": 4.265024281798726
+  }
+}

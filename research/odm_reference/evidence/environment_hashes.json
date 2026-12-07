@@ -1,0 +1,26 @@
+{
+  "input_jar": {
+    "bytes": 1401398,
+    "sha256": "1336c86e9143709f297293f709a038dc27ac40379ce4cbe025508a85fc16cbbd"
+  },
+  "minecraft_1_20_1": {
+    "bytes": 23028853,
+    "sha256": "56b71336d2b4fdffd197f56595b0da93e32a946f78f382a299b8f4b92758bb0f"
+  },
+  "cfr_0_152": {
+    "bytes": 2162315,
+    "sha256": "f686e8f3ded377d7bc87d216a90e9e9512df4156e75b06c655a16648ae8765b2"
+  },
+  "tiny_remapper_0_10_4": {
+    "bytes": 742430,
+    "sha256": "aff82c3e052d031be8cba33f97a5e4d1b0098f6a9e942f4457706f751b4032b2"
+  },
+  "yarn_1_20_1_build_10": {
+    "bytes": 1301421,
+    "sha256": "5444b470f35b892862908bb27314c0b5b325369fd60896d8d809e635d5371bea"
+  },
+  "intermediary_1_20_1": {
+    "bytes": 508743,
+    "sha256": "26b60a7dac40e19609cdf095f7124a79ea426d8a84344bc8883c7210f0294799"
+  }
+}

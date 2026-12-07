@@ -1,0 +1,45 @@
+STOP_MODE all
+ORIGINAL_COPY D:\game\TTR\characters\character_original.glb bytes=31414076 sha256=2b8ad06df0f5bb4180f12161f8e17d98b26fc16565f5fa921bc32ca9297812bc
+IMPORT C:\Users\dimas\Downloads\tripo_pbr_model_bc5bab8a-5dd1-4db4-a67e-f831692e4707_meshopt.glb
+SOURCE verts=2505665 polys=4886514 tris=4886514 boundary=124056 degenerate=140
+ORIENT arm=Y face_sign=1 back_sign=-1 angle=-90.0 torso_samples=505330
+SCALED height=1.8000 width=1.5263 depth=0.3736 factor=1.8349
+ENGINE BLENDER_EEVEE
+SKIP original renders, orient pass already wrote them
+CLEANUP weld=5e-05 verts 2505665 -> 2442995 removed 62670
+COLLAPSE 4886037 tris, ratio 0.004093, target 20000
+COLLAPSE result 19999 tris, 9976 verts
+CLEANUP weld=5e-05 verts 9976 -> 9976 removed 0
+FILL holes with 4 or fewer sides
+SMOOTH angle=50.0
+ISLANDS count=1 top=[9976]
+JOINTS {"height": 1.8007, "arm_z": 1.3344, "torso_x": 0.1853, "shoulder_l": [0.1686, -0.0569, 1.3421], "elbow_l": [0.437, -0.0069, 1.3173], "hand_l": [0.7101, -0.0165, 1.3236], "pelvis": [0.0, 0.0093, 1.1165], "knee_l": [0.092, 0.0191, 0.551]}
+GROUP Shoulder_L verts=126 radius=0.07
+GROUP Elbow_L verts=18 radius=0.055
+GROUP Hand_L verts=114 radius=0.07
+GROUP Pelvis verts=19 radius=0.09
+GROUP Knee_L verts=7 radius=0.06
+GROUP Shoulder_R verts=91 radius=0.07
+GROUP Elbow_R verts=18 radius=0.055
+GROUP Hand_R verts=112 radius=0.07
+GROUP Knee_R verts=4 radius=0.06
+FINAL Character verts=9976 tris=19999 boundary=2 nonmanifold=8 degenerate=0
+CHECKPOINT D:\game\TTR\characters\character_optimized.blend
+SHOT D:\game\TTR\characters\preview\optimized_beauty_front.png
+SHOT D:\game\TTR\characters\preview\optimized_beauty_side.png
+SHOT D:\game\TTR\characters\preview\optimized_beauty_three_quarter.png
+SHOT D:\game\TTR\characters\preview\optimized_beauty_back.png
+SHOT D:\game\TTR\characters\preview\optimized_wire_front.png
+SHOT D:\game\TTR\characters\preview\optimized_wire_side.png
+SHOT D:\game\TTR\characters\preview\optimized_wire_three_quarter.png
+SHOT D:\game\TTR\characters\preview\optimized_wire_back.png
+SHOT D:\game\TTR\characters\preview\optimized_wire_shoulder.png
+SHOT D:\game\TTR\characters\preview\optimized_wire_elbow.png
+SHOT D:\game\TTR\characters\preview\optimized_wire_hand.png
+SHOT D:\game\TTR\characters\preview\optimized_wire_pelvis.png
+SHOT D:\game\TTR\characters\preview\optimized_wire_knee.png
+SAVED D:\game\TTR\characters\character_optimized.blend
+EXPORTED D:\game\TTR\characters\character_optimized.glb
+EXPORTED D:\game\TTR\characters\character_optimized.fbx
+REPORT D:\game\TTR\characters\optimization_report.json
+PREPARE_DONE

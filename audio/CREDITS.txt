@@ -1,0 +1,23 @@
+flight.ogg — wind whoosh loop, SketchMan3, CC0 1.0
+https://opengameart.org/content/wind-whoosh-loop
+
+boost.ogg — thrusterFire_002 from Kenney Sci-fi Sounds, CC0 1.0
+https://kenney.nl/assets/sci-fi-sounds
+
+retract.mp3 — ROPEMvmt Rope Zip Fast, MPierluissi, CC0 1.0
+https://freesound.org/people/MPierluissi/sounds/527413/
+
+hook_hit.wav — thud2 from Metal Impact Sounds, Brian MacIntosh, CC0 1.0
+https://opengameart.org/content/metal-impact-sounds
+
+hook_metal.wav — bong1 from Metal Impact Sounds, Brian MacIntosh, CC0 1.0
+https://opengameart.org/content/metal-impact-sounds
+
+breath.wav — Breathing Tired, mikeask, CC0 1.0 (cleaned)
+https://opengameart.org/content/breathing-tired
+
+creak.wav — Creaky Door Hinge Spooky, w.forster.1, CC0 1.0
+https://opengameart.org/content/creaky-door-hinge-spooky
+
+audio/steps/step_*.ogg — Footsteps, GboxMikeFozzy, CC0 1.0
+https://opengameart.org/content/footsteps-0

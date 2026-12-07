@@ -1,0 +1,1801 @@
+# Индекс исследованных методов
+
+Строки: CFR output в work/decompiled (intermediary) и work/vanilla (Yarn named).
+
+## decompiled/daot/BladeItem.java
+
+- L19: `public BladeItem()`
+
+## decompiled/daot/CameraTiltHandler.java
+
+- L31: `public static void register()`
+- L35: `private static void tick(class_310 client)`
+- L69: `private static boolean isWearingODMGear(class_746 player)`
+- L73: `private static float smoothLerp(float current, float target, float speed)`
+- L77: `public static float getCurrentTilt(float partialTick)`
+- L81: `public static float getCurrentTilt()`
+
+## decompiled/daot/DannysAot.java
+
+- L69: `public void onInitialize()`
+
+## decompiled/daot/DannysAotClient.java
+
+- L56: `public void onInitializeClient()`
+
+## decompiled/daot/FadingLoopSound.java
+
+- L31: `public FadingLoopSound(class_3414 sound, class_3419 source, float volume, float pitch, double x, double y, double z, float fadeInSpeed, float fadeOutSpeed)`
+- L47: `public void method_16896()`
+- L63: `public void fadeOut()`
+- L68: `public boolean isStopping()`
+- L72: `public boolean isFadingIn()`
+
+## decompiled/daot/HookLineRenderer.java
+
+- L51: `public static void register()`
+- L55: `private static void renderHookLines(WorldRenderContext context)`
+- L106: `private static class_243 smoothBend(class_243 currentSmoothed, HookPoint hook)`
+- L116: `private static void renderZigzagLine(class_4587 poseStack, class_4597.class_4598 bufferSource, class_243 start, class_243 end, class_243 cameraPos, float progress)`
+- L159: `private static void renderCurvedLine(class_4587 poseStack, class_4597.class_4598 bufferSource, class_243 start, class_243 end, class_243 cameraPos, class_243 bendOffset)`
+
+## decompiled/daot/HookPoint.java
+
+- L28: `public void setHook(class_243 targetPos, class_243 startPos)`
+- L37: `public void setHookOnEntity(class_243 targetPos, class_243 startPos, class_1297 entity)`
+- L48: `public void updateEntityPosition()`
+- L56: `public void startRetract(class_243 playerPos)`
+- L63: `public void release()`
+- L73: `public void updateVelocity(class_243 velocity)`
+- L77: `public float getExtensionProgress()`
+- L89: `public float getRetractionProgress()`
+- L101: `public class_243 getCurrentPosition()`
+
+## decompiled/daot/mixin/ExampleMixin.java
+
+- L22: `private void init(CallbackInfo info)`
+
+## decompiled/daot/mixin/FallDamageMixin.java
+
+- L36: `private void preventFallDamageWithODM(float fallDistance, float multiplier, class_1282 source, CallbackInfoReturnable<Boolean> cir)`
+
+## decompiled/daot/mixin/GameRendererMixin.java
+
+- L32: `private void applyODMGearTilt(class_4587 poseStack, float partialTick, CallbackInfo ci)`
+
+## decompiled/daot/ModSounds.java
+
+- L25: `private static class_3414 register(String name)`
+- L30: `public static void initialize()`
+
+## decompiled/daot/ODMGasHUD.java
+
+- L52: `public static void register()`
+- L81: `private static int getActionBarY(class_332 guiGraphics)`
+- L85: `private static void renderWarning(class_332 guiGraphics, class_310 mc, String message)`
+- L93: `private static void renderGasBar(class_332 guiGraphics, class_310 mc, int gas, boolean leftActive, boolean rightActive)`
+- L119: `public static void showWarning(String message, int durationMs)`
+- L124: `public static void showOutOfGas()`
+- L128: `public static void showNoBladeOffhand()`
+- L132: `public static void showNoBladeMainhand()`
+
+## decompiled/daot/ODMGearItem.java
+
+- L58: `public ODMGearItem(class_1741 material, class_1738.class_8051 type, class_1792.class_1793 properties)`
+- L62: `public void createRenderer(Consumer<Object> consumer)`
+- L68: `public Supplier<Object> getRenderProvider()`
+- L72: `public static int getGas(class_1799 stack)`
+- L80: `public static void setGas(class_1799 stack, int amount)`
+- L85: `public static boolean consumeGas(class_1799 stack, int amount, class_1657 player)`
+- L97: `public static boolean hasGas(class_1799 stack, class_1657 player)`
+- L104: `public void registerControllers(AnimatableManager.ControllerRegistrar controllers)`
+- L108: `public AnimatableInstanceCache getAnimatableInstanceCache()`
+- L112: `public void method_7851(class_1799 stack, @Nullable class_1937 level, List<class_2561> tooltipComponents, class_1836 tooltipFlag)`
+
+## decompiled/daot/ODMGearItemModel.java
+
+- L25: `public class_2960 getModelResource(ODMGearItem animatable)`
+- L29: `public class_2960 getTextureResource(ODMGearItem animatable)`
+- L33: `public class_2960 getAnimationResource(ODMGearItem animatable)`
+
+## decompiled/daot/ODMGearItemRenderer.java
+
+- L22: `public ODMGearItemRenderer()`
+
+## decompiled/daot/ODMGearModel.java
+
+- L25: `public class_2960 getModelResource(ODMGearItem animatable)`
+- L29: `public class_2960 getTextureResource(ODMGearItem animatable)`
+- L33: `public class_2960 getAnimationResource(ODMGearItem animatable)`
+
+## decompiled/daot/ODMGearRenderer.java
+
+- L22: `public ODMGearRenderer()`
+
+## decompiled/daot/ODMSoundManager.java
+
+- L35: `public static void playGasBoostSound(class_746 player)`
+- L50: `public static void stopGasBoostSound(class_746 player)`
+- L57: `public static void playFlightSound(class_746 player)`
+- L72: `public static void stopFlightSound(class_746 player)`
+- L79: `public static void stopAllSounds(class_746 player)`
+
+## decompiled/daot/ODMTickHandler.java
+
+- L98: `public static void register()`
+- L217: `private static boolean isWearingODMGear(class_746 player)`
+- L221: `private static class_239 getPlayerLookTarget(class_746 player)`
+- L237: `private static class_3966 projectileUtil_getEntityHitResult(class_1937 level, class_1297 shooter, class_243 startVec, class_243 endVec, class_238 boundingBox, Predicate<class_1297> filter)`
+- L257: `private static void applyHookMovement(class_746 player, HookPoint leftHook, HookPoint rightHook)`
+- L388: `private static void spawnBoostParticles(class_746 player)`
+- L440: `private static void spawnHookImpactParticles(class_746 player, class_243 hookPos, class_239 hit)`
+- L462: `private static void clearHooks(class_746 player)`
+- L472: `private static void forceRetractHooks(class_746 player, HookPoint leftHook, HookPoint rightHook)`
+- L490: `public static HookPoint getLeftHook(UUID playerId)`
+- L494: `public static HookPoint getRightHook(UUID playerId)`
+
+## decompiled/daot/TitanEntity.java
+
+- L86: `public TitanEntity(class_1299<? extends class_1588> entityType, class_1937 level)`
+- L90: `public float method_49476()`
+- L94: `public static class_5132.class_5133 createAttributes()`
+- L98: `protected void method_5959()`
+- L108: `private void spawnNapeEntity()`
+- L117: `public void method_5650(class_1297.class_5529 reason)`
+- L124: `public void method_5773()`
+- L149: `public float getSmoothedHeadPitch()`
+- L153: `protected void method_6108()`
+- L161: `public int method_5986()`
+- L165: `public int method_20240()`
+- L169: `public void setAllowNapeDamage(boolean allow)`
+- L173: `public boolean method_5643(class_1282 source, float amount)`
+- L182: `public boolean method_5679(class_1282 source)`
+- L186: `public void registerControllers(AnimatableManager.ControllerRegistrar controllers)`
+- L191: `private <T extends GeoAnimatable> PlayState predicate(AnimationState<T> state)`
+- L203: `private <T extends GeoAnimatable> PlayState deathPredicate(AnimationState<T> state)`
+- L211: `public AnimatableInstanceCache getAnimatableInstanceCache()`
+
+## decompiled/daot/TitanModel.java
+
+- L33: `public class_2960 getModelResource(TitanEntity animatable)`
+- L37: `public class_2960 getTextureResource(TitanEntity animatable)`
+- L41: `public class_2960 getAnimationResource(TitanEntity animatable)`
+- L45: `public void setCustomAnimations(TitanEntity animatable, long instanceId, AnimationState<TitanEntity> animationState)`
+
+## decompiled/daot/TitanNapeEntity.java
+
+- L43: `public TitanNapeEntity(class_1299<? extends class_1308> entityType, class_1937 level)`
+- L50: `public static class_5132.class_5133 createAttributes()`
+- L54: `public void setParentTitan(TitanEntity titan)`
+- L59: `public TitanEntity getParentTitan()`
+- L77: `protected void method_5959()`
+- L80: `public void method_5773()`
+- L101: `public boolean method_5643(class_1282 source, float amount)`
+- L130: `public boolean method_5679(class_1282 source)`
+- L139: `public void method_5652(class_2487 tag)`
+- L146: `public void method_5749(class_2487 tag)`
+- L153: `public boolean method_5810()`
+- L157: `protected void method_6087(class_1297 entity)`
+- L160: `public boolean method_30948()`
+- L164: `public boolean method_5863()`
+
+## decompiled/daot/TitanNapeRenderer.java
+
+- L29: `public TitanNapeRenderer(class_5617.class_5618 context)`
+- L33: `public void render(TitanNapeEntity entity, float entityYaw, float partialTicks, class_4587 poseStack, class_4597 buffer, int packedLight)`
+- L37: `public class_2960 getTextureLocation(TitanNapeEntity entity)`
+
+## decompiled/daot/TitanRenderer.java
+
+- L26: `public TitanRenderer(class_5617.class_5618 context)`
+- L30: `protected float getDeathMaxRotation(TitanEntity animatable)`
+- L34: `public int getPackedOverlay(TitanEntity animatable, float u, float partialTick)`
+
+## vanilla/net/minecraft/client/input/KeyboardInput.java
+
+- L13: `public KeyboardInput(GameOptions settings)`
+- L17: `private static float getMovementMultiplier(boolean positive, boolean negative)`
+- L25: `public void tick(boolean slowDown, float slowDownFactor)`
+
+## vanilla/net/minecraft/client/MinecraftClient.java
+
+- L438: `public MinecraftClient(RunArgs args)`
+- L613: `private void collectLoadTimes()`
+- L619: `private void onInitFinished(RealmsClient realms, ResourceReload reload, RunArgs.QuickPlay quickPlay)`
+- L629: `private static boolean isCountrySetTo(Object country)`
+- L638: `public void updateWindowTitle()`
+- L642: `private String getWindowTitle()`
+- L665: `private UserApiService createUserApiService(YggdrasilAuthenticationService authService, RunArgs runArgs)`
+- L675: `public static ModStatus getModStatus()`
+- L679: `private void handleResourceReloadException(Throwable throwable)`
+- L687: `public void onResourceReloadFailure(Throwable exception, @Nullable Text resourceName)`
+- L697: `private void onForcedResourceReloadFailure()`
+- L707: `private void showResourceReloadFailureToast(@Nullable Text description)`
+- L712: `public void run()`
+- L765: `private void initializeSearchProviders()`
+- L775: `private void handleGlErrorByDisableVsync(int error, long description)`
+- L780: `private static boolean checkIs64Bit()`
+- L790: `public Framebuffer getFramebuffer()`
+- L794: `public String getGameVersion()`
+- L798: `public String getVersionType()`
+- L802: `public void setCrashReportSupplierAndAddDetails(CrashReport crashReport)`
+- L806: `public void setCrashReportSupplier(CrashReport crashReport)`
+- L810: `public static void printCrashReport(CrashReport report)`
+- L826: `public boolean forcesUnicodeFont()`
+- L830: `public CompletableFuture<Void> reloadResources()`
+- L834: `private CompletableFuture<Void> reloadResources(boolean force)`
+- L862: `private void checkGameData()`
+- L895: `public LevelStorage getLevelStorage()`
+- L899: `private void openChatScreen(String text)`
+- L921: `public void setScreen(@Nullable Screen screen)`
+- L954: `public void setOverlay(@Nullable Overlay overlay)`
+- L958: `public void stop()`
+- L990: `public void close()`
+- L1019: `private void render(boolean tick)`
+- L1138: `private boolean shouldMonitorTickDuration()`
+- L1142: `private Profiler startMonitor(boolean active, @Nullable TickDurationMonitor monitor)`
+- L1166: `private void endMonitor(boolean active, @Nullable TickDurationMonitor monitor)`
+- L1175: `public void onResolutionChanged()`
+- L1188: `public void onCursorEnterChanged()`
+- L1192: `public int getCurrentFps()`
+- L1196: `public long getRenderTime()`
+- L1200: `private int getFramerateLimit()`
+- L1207: `public void cleanUpAfterCrash()`
+- L1228: `public boolean toggleDebugProfiler(Consumer<Text> chatMessageSender)`
+- L1268: `private void stopRecorder()`
+- L1275: `private void forceStopRecorder()`
+- L1286: `private Path saveProfilingResult(SystemDetails details, List<Path> files)`
+- L1321: `public void handleProfilerKeyPress(int digit)`
+- L1343: `private void drawProfilerResults(DrawContext context, ProfileResult profileResult)`
+- L1428: `public void scheduleStop()`
+- L1432: `public boolean isRunning()`
+- L1436: `public void openPauseMenu(boolean pause)`
+- L1450: `private void handleBlockBreaking(boolean breaking)`
+- L1470: `private boolean doAttack()`
+- L1515: `private void doItemUse()`
+- L1577: `public MusicTracker getMusicTracker()`
+- L1581: `public void tick()`
+- L1692: `private boolean isConnectedToServer()`
+- L1696: `private void handleInputEvents()`
+- L1787: `public TelemetryManager getTelemetryManager()`
+- L1791: `public double getGpuUtilizationPercentage()`
+- L1795: `public ProfileKeys getProfileKeys()`
+- L1799: `public IntegratedServerLoader createIntegratedServerLoader()`
+- L1803: `public void startIntegratedServer(String levelName, LevelStorage.Session session, ResourcePackManager dataPackManager, SaveLoader saveLoader, boolean newWorld)`
+- L1858: `public void joinWorld(ClientWorld world)`
+- L1872: `public void disconnect()`
+- L1876: `public void disconnect(Screen screen)`
+- L1910: `private void reset(Screen screen)`
+- L1920: `public void setScreenAndRender(Screen screen)`
+- L1927: `private void setWorld(@Nullable ClientWorld world)`
+- L1934: `public boolean isOptionalTelemetryEnabled()`
+- L1938: `public boolean isOptionalTelemetryEnabledByApi()`
+- L1942: `public boolean isTelemetryEnabledByApi()`
+- L1946: `public boolean isMultiplayerEnabled()`
+- L1950: `public boolean isRealmsEnabled()`
+- L1954: `public boolean isMultiplayerBanned()`
+- L1959: `public BanDetails getMultiplayerBanDetails()`
+- L1963: `public boolean shouldBlockMessages(UUID sender)`
+- L1970: `public ChatRestriction getChatRestriction()`
+- L1983: `public final boolean isDemo()`
+- L1988: `public ClientPlayNetworkHandler getNetworkHandler()`
+- L1992: `public static boolean isHudEnabled()`
+- L1996: `public static boolean isFancyGraphicsOrBetter()`
+- L2000: `public static boolean isFabulousGraphicsOrBetter()`
+- L2004: `public static boolean isAmbientOcclusionEnabled()`
+- L2011: `private void doItemPick()`
+- L2069: `private void addBlockEntityNbt(ItemStack stack, BlockEntity blockEntity)`
+- L2090: `public CrashReport addDetailsToCrashReport(CrashReport report)`
+- L2103: `public static void addSystemDetailsToCrashReport(@Nullable MinecraftClient client, @Nullable LanguageManager languageManager, String version, @Nullable GameOptions options, CrashReport report)`
+- L2108: `private static SystemDetails addSystemDetailsToCrashReport(SystemDetails systemDetails, @Nullable MinecraftClient client, @Nullable LanguageManager languageManager, String version, GameOptions options)`
+- L2144: `public static MinecraftClient getInstance()`
+- L2148: `public CompletableFuture<Void> reloadResourcesConcurrently()`
+- L2152: `public void ensureAbuseReportContext(ReporterEnvironment environment)`
+- L2159: `public ServerInfo getCurrentServerEntry()`
+- L2163: `public boolean isInSingleplayer()`
+- L2167: `public boolean isIntegratedServerRunning()`
+- L2172: `public IntegratedServer getServer()`
+- L2176: `public boolean isConnectedToLocalServer()`
+- L2181: `public Session getSession()`
+- L2185: `public PropertyMap getSessionProperties()`
+- L2193: `public Proxy getNetworkProxy()`
+- L2197: `public TextureManager getTextureManager()`
+- L2201: `public ResourceManager getResourceManager()`
+- L2205: `public ResourcePackManager getResourcePackManager()`
+- L2209: `public DefaultResourcePack getDefaultResourcePack()`
+- L2213: `public ServerResourcePackProvider getServerResourcePackProvider()`
+- L2217: `public Path getResourcePackDir()`
+- L2221: `public LanguageManager getLanguageManager()`
+- L2225: `public Function<Identifier, Sprite> getSpriteAtlas(Identifier id)`
+- L2229: `public boolean is64Bit()`
+- L2233: `public boolean isPaused()`
+- L2237: `public VideoWarningManager getVideoWarningManager()`
+- L2241: `public SoundManager getSoundManager()`
+- L2245: `public MusicSound getMusicType()`
+- L2269: `public MinecraftSessionService getSessionService()`
+- L2273: `public PlayerSkinProvider getSkinProvider()`
+- L2278: `public Entity getCameraEntity()`
+- L2282: `public void setCameraEntity(Entity entity)`
+- L2287: `public boolean hasOutline(Entity entity)`
+- L2292: `protected Thread getThread()`
+- L2297: `protected Runnable createTask(Runnable runnable)`
+- L2302: `protected boolean canExecute(Runnable task)`
+- L2306: `public BlockRenderManager getBlockRenderManager()`
+- L2310: `public EntityRenderDispatcher getEntityRenderDispatcher()`
+- L2314: `public BlockEntityRenderDispatcher getBlockEntityRenderDispatcher()`
+- L2318: `public ItemRenderer getItemRenderer()`
+- L2322: `public <T> SearchProvider<T> getSearchProvider(SearchManager.Key<T> key)`
+- L2326: `public <T> void reloadSearchProvider(SearchManager.Key<T> key, List<T> values)`
+- L2330: `public MetricsData getMetricsData()`
+- L2334: `public boolean isConnectedToRealms()`
+- L2338: `public void setConnectedToRealms(boolean connectedToRealms)`
+- L2342: `public DataFixer getDataFixer()`
+- L2346: `public float getTickDelta()`
+- L2350: `public float getLastFrameDuration()`
+- L2354: `public BlockColors getBlockColors()`
+- L2358: `public boolean hasReducedDebugInfo()`
+- L2362: `public ToastManager getToastManager()`
+- L2366: `public TutorialManager getTutorialManager()`
+- L2370: `public boolean isWindowFocused()`
+- L2374: `public HotbarStorage getCreativeHotbarStorage()`
+- L2378: `public BakedModelManager getBakedModelManager()`
+- L2382: `public PaintingManager getPaintingManager()`
+- L2386: `public StatusEffectSpriteManager getStatusEffectSpriteManager()`
+- L2391: `public void onWindowFocusChanged(boolean focused)`
+- L2398: `public Text takePanorama(File directory, int width, int height)`
+- L2480: `private Text takeHugeScreenshot(File gameDirectory, int unitWidth, int unitHeight, int width, int height)`
+- L2512: `public Profiler getProfiler()`
+- L2517: `public WorldGenerationProgressTracker getWorldGenerationProgressTracker()`
+- L2521: `public SplashTextResourceSupplier getSplashTextLoader()`
+- L2526: `public Overlay getOverlay()`
+- L2530: `public SocialInteractionsManager getSocialInteractionsManager()`
+- L2534: `public boolean shouldRenderAsync()`
+- L2538: `public Window getWindow()`
+- L2542: `public BufferBuilderStorage getBufferBuilders()`
+- L2546: `public void setMipmapLevels(int mipmapLevels)`
+- L2550: `public EntityModelLoader getEntityModelLoader()`
+- L2554: `public boolean shouldFilterText()`
+- L2558: `public void loadBlockList()`
+- L2563: `public Realms32BitWarningChecker getRealms32BitWarningChecker()`
+- L2568: `public SignatureVerifier getServicesSignatureVerifier()`
+- L2572: `public GuiNavigationType getNavigationType()`
+- L2576: `public void setNavigationType(GuiNavigationType navigationType)`
+- L2580: `public NarratorManager getNarratorManager()`
+- L2584: `public MessageHandler getMessageHandler()`
+- L2588: `public AbuseReportContext getAbuseReportContext()`
+- L2592: `public RealmsPeriodicCheckers getRealmsPeriodicCheckers()`
+- L2596: `public QuickPlayLogger getQuickPlayLogger()`
+
+## vanilla/net/minecraft/client/network/AbstractClientPlayerEntity.java
+
+- L45: `public AbstractClientPlayerEntity(ClientWorld world, GameProfile profile)`
+- L51: `public boolean isSpectator()`
+- L57: `public boolean isCreative()`
+- L62: `public boolean canRenderCapeTexture()`
+- L67: `protected PlayerListEntry getPlayerListEntry()`
+- L75: `public void tick()`
+- L80: `public Vec3d lerpVelocity(float tickDelta)`
+- L84: `public boolean hasSkinTexture()`
+- L89: `public Identifier getSkinTexture()`
+- L95: `public Identifier getCapeTexture()`
+- L100: `public boolean canRenderElytraTexture()`
+- L105: `public Identifier getElytraTexture()`
+- L110: `public static void loadSkin(Identifier id, String playerName)`
+- L119: `public static Identifier getSkinId(String playerName)`
+- L123: `public String getModel()`
+- L128: `public float getFovMultiplier()`
+
+## vanilla/net/minecraft/client/network/ClientPlayerEntity.java
+
+- L148: `public ClientPlayerEntity(MinecraftClient client, ClientWorld world, ClientPlayNetworkHandler networkHandler, StatHandler stats, ClientRecipeBook recipeBook, boolean lastSneaking, boolean lastSprinting)`
+- L162: `public boolean damage(DamageSource source, float amount)`
+- L167: `public void heal(float amount)`
+- L171: `public boolean startRiding(Entity entity, boolean force)`
+- L183: `public void dismountVehicle()`
+- L189: `public float getPitch(float tickDelta)`
+- L194: `public float getYaw(float tickDelta)`
+- L202: `public void tick()`
+- L223: `public float getMoodPercentage()`
+- L231: `private void sendMovementPackets()`
+- L277: `private void sendSprintingPacket()`
+- L286: `public boolean dropSelectedItem(boolean entireStack)`
+- L294: `public void swingHand(Hand hand)`
+- L300: `public void requestRespawn()`
+- L306: `protected void applyDamage(DamageSource source, float amount)`
+- L314: `public void closeHandledScreen()`
+- L319: `public void closeScreen()`
+- L324: `public void updateHealth(float health)`
+- L345: `public void sendAbilitiesUpdate()`
+- L350: `public boolean isMainPlayer()`
+- L355: `public boolean isHoldingOntoLadder()`
+- L360: `public boolean shouldSpawnSprintingParticles()`
+- L365: `public boolean shouldDisplaySoulSpeedEffects()`
+- L369: `protected void startRidingJump()`
+- L373: `public void openRidingInventory()`
+- L377: `public void setServerBrand(@Nullable String serverBrand)`
+- L382: `public String getServerBrand()`
+- L386: `public StatHandler getStatHandler()`
+- L390: `public ClientRecipeBook getRecipeBook()`
+- L394: `public void onRecipeDisplayed(Recipe<?> recipe)`
+- L402: `protected int getPermissionLevel()`
+- L406: `public void setClientPermissionLevel(int clientPermissionLevel)`
+- L411: `public void sendMessage(Text message, boolean overlay)`
+- L415: `private void pushOutOfBlocks(double x, double z)`
+- L443: `private boolean wouldCollideAt(BlockPos pos)`
+- L449: `public void setExperience(float progress, int total, int level)`
+- L456: `public void sendMessage(Text message)`
+- L461: `public void handleStatus(byte status)`
+- L469: `public void setShowsDeathScreen(boolean showsDeathScreen)`
+- L473: `public boolean showsDeathScreen()`
+- L478: `public void playSound(SoundEvent sound, float volume, float pitch)`
+- L483: `public void playSound(SoundEvent event, SoundCategory category, float volume, float pitch)`
+- L488: `public boolean canMoveVoluntarily()`
+- L493: `public void setCurrentHand(Hand hand)`
+- L504: `public boolean isUsingItem()`
+- L509: `public void clearActiveItem()`
+- L515: `public Hand getActiveHand()`
+- L520: `public void onTrackedDataSet(TrackedData<?> data)`
+- L538: `public JumpingMount getJumpingMount()`
+- L544: `public float getMountJumpStrength()`
+- L549: `public boolean shouldFilterText()`
+- L554: `public void openEditSignScreen(SignBlockEntity sign, boolean front)`
+- L564: `public void openCommandBlockMinecartScreen(CommandBlockExecutor commandBlockExecutor)`
+- L569: `public void openCommandBlockScreen(CommandBlockBlockEntity commandBlock)`
+- L574: `public void openStructureBlockScreen(StructureBlockBlockEntity structureBlock)`
+- L579: `public void openJigsawScreen(JigsawBlockEntity jigsaw)`
+- L584: `public void useBook(ItemStack book, Hand hand)`
+- L591: `public void addCritParticles(Entity target)`
+- L596: `public void addEnchantedHitParticles(Entity target)`
+- L601: `public boolean isSneaking()`
+- L606: `public boolean isInSneakingPose()`
+- L610: `public boolean shouldSlowDown()`
+- L615: `public void tickNewAi()`
+- L628: `protected boolean isCamera()`
+- L632: `public void init()`
+- L647: `public void tickMovement()`
+- L783: `protected void updatePostDeath()`
+- L790: `private void updateNausea()`
+- L815: `public void tickRiding()`
+- L826: `public boolean isRiding()`
+- L832: `public StatusEffectInstance removeStatusEffectInternal(@Nullable StatusEffect type)`
+- L841: `public void move(MovementType movementType, Vec3d movement)`
+- L848: `public boolean isAutoJumpEnabled()`
+- L852: `protected void autoJump(float dx, float dz)`
+- L949: `protected boolean hasCollidedSoftly(Vec3d adjustedMovement)`
+- L965: `private boolean shouldAutoJump()`
+- L969: `private boolean hasMovementInput()`
+- L974: `private boolean canStartSprinting()`
+- L978: `private boolean canVehicleSprint(Entity vehicle)`
+- L982: `private boolean isWalking()`
+- L987: `private boolean canSprint()`
+- L991: `public float getUnderwaterVisibility()`
+- L1005: `public void onGameModeChanged(GameMode gameMode)`
+- L1012: `public boolean isSubmergedInWater()`
+- L1017: `protected boolean updateWaterSubmersionState()`
+- L1034: `public Vec3d getLeashPos(float delta)`
+- L1046: `public void onPickupSlotClick(ItemStack cursorStack, ItemStack slotStack, ClickType clickType)`
+- L1051: `public float getBodyYaw()`
+
+## vanilla/net/minecraft/client/render/GameRenderer.java
+
+- L274: `public GameRenderer(MinecraftClient client, HeldItemRenderer heldItemRenderer, ResourceManager resourceManager, BufferBuilderStorage buffers)`
+- L285: `public void close()`
+- L296: `public void setRenderHand(boolean renderHand)`
+- L300: `public void setBlockOutlineEnabled(boolean blockOutlineEnabled)`
+- L304: `public void setRenderingPanorama(boolean renderingPanorama)`
+- L308: `public boolean isRenderingPanorama()`
+- L312: `public void disablePostProcessor()`
+- L320: `public void togglePostProcessorEnabled()`
+- L324: `public void onCameraEntitySet(@Nullable Entity entity)`
+- L338: `public void cycleSuperSecretSetting()`
+- L374: `public ResourceReloader createProgramReloader()`
+- L422: `public void preloadPrograms(ResourceFactory factory)`
+- L442: `private ShaderProgram preloadProgram(ResourceFactory factory, String name, VertexFormat format)`
+- L651: `private void clearPrograms()`
+- L658: `public ShaderProgram getProgram(@Nullable String name)`
+- L665: `public void tick()`
+- L693: `public PostEffectProcessor getPostProcessor()`
+- L697: `public void onResized(int width, int height)`
+- L704: `public void updateTargetedEntity(float tickDelta)`
+- L753: `private void updateFovMultiplier()`
+- L769: `private double getFov(Camera camera, float tickDelta, boolean changingFov)`
+- L789: `private void tiltViewWhenHurt(MatrixStack matrices, float tickDelta)`
+- L810: `private void bobView(MatrixStack matrices, float tickDelta)`
+- L823: `public void renderWithZoom(float zoom, float zoomX, float zoomY)`
+- L833: `private void renderHand(MatrixStack matrices, Camera camera, float tickDelta)`
+- L861: `public void loadProjectionMatrix(Matrix4f projectionMatrix)`
+- L865: `public Matrix4f getBasicProjectionMatrix(double fov)`
+- L876: `public float getFarPlaneDistance()`
+- L880: `public static float getNightVisionStrength(LivingEntity entity, float tickDelta)`
+- L888: `public void render(float tickDelta, long startTime, boolean tick)`
+- L983: `private void updateWorldIcon()`
+- L1005: `private void updateWorldIcon(Path path)`
+- L1034: `private boolean shouldRenderBlockOutline()`
+- L1059: `public void renderWorld(float tickDelta, long limitTime, MatrixStack matrices)`
+- L1106: `public void reset()`
+- L1113: `public MapRenderer getMapRenderer()`
+- L1117: `public void showFloatingItem(ItemStack floatingItem)`
+- L1124: `private void renderFloatingItem(int scaledWidth, int scaledHeight, float tickDelta)`
+- L1154: `private void renderNausea(DrawContext context, float distortionStrength)`
+- L1179: `public MinecraftClient getClient()`
+- L1183: `public float getSkyDarkness(float tickDelta)`
+- L1187: `public float getViewDistance()`
+- L1191: `public Camera getCamera()`
+- L1195: `public LightmapTextureManager getLightmapTextureManager()`
+- L1199: `public OverlayTexture getOverlayTexture()`
+- L1204: `public static ShaderProgram getPositionProgram()`
+- L1209: `public static ShaderProgram getPositionColorProgram()`
+- L1214: `public static ShaderProgram getPositionColorTexProgram()`
+- L1219: `public static ShaderProgram getPositionTexProgram()`
+- L1224: `public static ShaderProgram getPositionTexColorProgram()`
+- L1229: `public static ShaderProgram getParticleProgram()`
+- L1234: `public static ShaderProgram getPositionColorLightmapProgram()`
+- L1239: `public static ShaderProgram getPositionColorTexLightmapProgram()`
+- L1244: `public static ShaderProgram getPositionTexColorNormalProgram()`
+- L1249: `public static ShaderProgram getPositionTexLightmapColorProgram()`
+- L1254: `public static ShaderProgram getRenderTypeSolidProgram()`
+- L1259: `public static ShaderProgram getRenderTypeCutoutMippedProgram()`
+- L1264: `public static ShaderProgram getRenderTypeCutoutProgram()`
+- L1269: `public static ShaderProgram getRenderTypeTranslucentProgram()`
+- L1274: `public static ShaderProgram getRenderTypeTranslucentMovingBlockProgram()`
+- L1279: `public static ShaderProgram getRenderTypeTranslucentNoCrumblingProgram()`
+- L1284: `public static ShaderProgram getRenderTypeArmorCutoutNoCullProgram()`
+- L1289: `public static ShaderProgram getRenderTypeEntitySolidProgram()`
+- L1294: `public static ShaderProgram getRenderTypeEntityCutoutProgram()`
+- L1299: `public static ShaderProgram getRenderTypeEntityCutoutNoNullProgram()`
+- L1304: `public static ShaderProgram getRenderTypeEntityCutoutNoNullZOffsetProgram()`
+- L1309: `public static ShaderProgram getRenderTypeItemEntityTranslucentCullProgram()`
+- L1314: `public static ShaderProgram getRenderTypeEntityTranslucentCullProgram()`
+- L1319: `public static ShaderProgram getRenderTypeEntityTranslucentProgram()`
+- L1324: `public static ShaderProgram getRenderTypeEntityTranslucentEmissiveProgram()`
+- L1329: `public static ShaderProgram getRenderTypeEntitySmoothCutoutProgram()`
+- L1334: `public static ShaderProgram getRenderTypeBeaconBeamProgram()`
+- L1339: `public static ShaderProgram getRenderTypeEntityDecalProgram()`
+- L1344: `public static ShaderProgram getRenderTypeEntityNoOutlineProgram()`
+- L1349: `public static ShaderProgram getRenderTypeEntityShadowProgram()`
+- L1354: `public static ShaderProgram getRenderTypeEntityAlphaProgram()`
+- L1359: `public static ShaderProgram getRenderTypeEyesProgram()`
+- L1364: `public static ShaderProgram getRenderTypeEnergySwirlProgram()`
+- L1369: `public static ShaderProgram getRenderTypeLeashProgram()`
+- L1374: `public static ShaderProgram getRenderTypeWaterMaskProgram()`
+- L1379: `public static ShaderProgram getRenderTypeOutlineProgram()`
+- L1384: `public static ShaderProgram getRenderTypeArmorGlintProgram()`
+- L1389: `public static ShaderProgram getRenderTypeArmorEntityGlintProgram()`
+- L1394: `public static ShaderProgram getRenderTypeGlintTranslucentProgram()`
+- L1399: `public static ShaderProgram getRenderTypeGlintProgram()`
+- L1404: `public static ShaderProgram getRenderTypeGlintDirectProgram()`
+- L1409: `public static ShaderProgram getRenderTypeEntityGlintProgram()`
+- L1414: `public static ShaderProgram getRenderTypeEntityGlintDirectProgram()`
+- L1419: `public static ShaderProgram getRenderTypeTextProgram()`
+- L1424: `public static ShaderProgram getRenderTypeTextBackgroundProgram()`
+- L1429: `public static ShaderProgram getRenderTypeTextIntensityProgram()`
+- L1434: `public static ShaderProgram getRenderTypeTextSeeThroughProgram()`
+- L1439: `public static ShaderProgram getRenderTypeTextBackgroundSeeThroughProgram()`
+- L1444: `public static ShaderProgram getRenderTypeTextIntensitySeeThroughProgram()`
+- L1449: `public static ShaderProgram getRenderTypeLightningProgram()`
+- L1454: `public static ShaderProgram getRenderTypeTripwireProgram()`
+- L1459: `public static ShaderProgram getRenderTypeEndPortalProgram()`
+- L1464: `public static ShaderProgram getRenderTypeEndGatewayProgram()`
+- L1469: `public static ShaderProgram getRenderTypeLinesProgram()`
+- L1474: `public static ShaderProgram getRenderTypeCrumblingProgram()`
+- L1479: `public static ShaderProgram getRenderTypeGuiProgram()`
+- L1484: `public static ShaderProgram getRenderTypeGuiOverlayProgram()`
+- L1489: `public static ShaderProgram getRenderTypeGuiTextHighlightProgram()`
+- L1494: `public static ShaderProgram getRenderTypeGuiGhostRecipeOverlayProgram()`
+- L1498: `public record CachedResourceFactory(ResourceFactory original, Map<Identifier, Resource> cache) implements ResourceFactory`
+
+## vanilla/net/minecraft/client/render/RenderTickCounter.java
+
+- L12: `public RenderTickCounter(float tps, long timeMillis)`
+- L17: `public int beginRenderTick(long timeMillis)`
+
+## vanilla/net/minecraft/client/world/ClientWorld.java
+
+- L136: `public void handlePlayerActionResponse(int sequence)`
+- L140: `public void handleBlockUpdate(BlockPos pos, BlockState state, int flags)`
+- L146: `public void processPendingUpdate(BlockPos pos, BlockState state, Vec3d playerPos)`
+- L162: `public boolean setBlockState(BlockPos pos, BlockState state, int flags, int maxUpdateDepth)`
+- L174: `public ClientWorld(ClientPlayNetworkHandler networkHandler, Properties properties, RegistryKey<World> registryRef, RegistryEntry<DimensionType> dimensionTypeEntry, int loadDistance, int simulationDistance, Supplier<Profiler> profiler, WorldRenderer worldRenderer, boolean debugWorld, long seed)`
+- L187: `public void enqueueChunkUpdate(Runnable updater)`
+- L191: `public void runQueuedChunkUpdates()`
+- L200: `public boolean hasNoChunkUpdaters()`
+- L204: `public DimensionEffects getDimensionEffects()`
+- L208: `public void tick(BooleanSupplier shouldKeepTicking)`
+- L219: `private void tickTime()`
+- L226: `public void setTime(long time)`
+- L230: `public void setTimeOfDay(long timeOfDay)`
+- L240: `public Iterable<Entity> getEntities()`
+- L244: `public void tickEntities()`
+- L258: `public boolean shouldUpdatePostDeath(Entity entity)`
+- L262: `public void tickEntity(Entity entity)`
+- L273: `private void tickPassenger(Entity entity, Entity passenger)`
+- L289: `public void unloadBlockEntities(WorldChunk chunk)`
+- L295: `public void resetChunkColor(ChunkPos chunkPos)`
+- L300: `public void reloadColor()`
+- L305: `public boolean isChunkLoaded(int chunkX, int chunkZ)`
+- L309: `public int getRegularEntityCount()`
+- L313: `public void addPlayer(int id, AbstractClientPlayerEntity player)`
+- L317: `public void addEntity(int id, Entity entity)`
+- L321: `private void addEntityPrivate(int id, Entity entity)`
+- L326: `public void removeEntity(int entityId, Entity.RemovalReason removalReason)`
+- L336: `public Entity getEntityById(int id)`
+- L341: `public void disconnect()`
+- L345: `public void doRandomBlockDisplayTicks(int centerX, int centerY, int centerZ)`
+- L357: `private Block getBlockParticle()`
+- L367: `public void randomBlockDisplayTick(int centerX, int centerY, int centerZ, int radius, Random random, @Nullable Block block, BlockPos.Mutable pos)`
+- L396: `private void addParticle(BlockPos pos, BlockState state, ParticleEffect parameters, boolean solidBelow)`
+- L422: `private void addParticle(BlockPos pos, ParticleEffect parameters, VoxelShape shape, double y)`
+- L426: `private void addParticle(double minX, double maxX, double minZ, double maxZ, double y, ParticleEffect parameters)`
+- L431: `public CrashReportSection addDetailsToCrashReport(CrashReport report)`
+- L439: `public void playSound(@Nullable PlayerEntity except, double x, double y, double z, RegistryEntry<SoundEvent> sound, SoundCategory category, float volume, float pitch, long seed)`
+- L446: `public void playSoundFromEntity(@Nullable PlayerEntity except, Entity entity, RegistryEntry<SoundEvent> sound, SoundCategory category, float volume, float pitch, long seed)`
+- L453: `public void playSound(double x, double y, double z, SoundEvent sound, SoundCategory category, float volume, float pitch, boolean useDistance)`
+- L457: `private void playSound(double x, double y, double z, SoundEvent event, SoundCategory category, float volume, float pitch, boolean useDistance, long seed)`
+- L469: `public void addFireworkParticle(double x, double y, double z, double velocityX, double velocityY, double velocityZ, @Nullable NbtCompound nbt)`
+- L474: `public void sendPacket(Packet<?> packet)`
+- L479: `public RecipeManager getRecipeManager()`
+- L483: `public void setScoreboard(Scoreboard scoreboard)`
+- L488: `public QueryableTickScheduler<Block> getBlockTickScheduler()`
+- L493: `public QueryableTickScheduler<Fluid> getFluidTickScheduler()`
+- L498: `public ClientChunkManager getChunkManager()`
+- L504: `public MapState getMapState(String id)`
+- L508: `public void putClientsideMapState(String id, MapState state)`
+- L513: `public void putMapState(String id, MapState state)`
+- L517: `public int getNextMapId()`
+- L522: `public Scoreboard getScoreboard()`
+- L527: `public void updateListeners(BlockPos pos, BlockState oldState, BlockState newState, int flags)`
+- L532: `public void scheduleBlockRerenderIfNeeded(BlockPos pos, BlockState old, BlockState updated)`
+- L536: `public void scheduleBlockRenders(int x, int y, int z)`
+- L541: `public void setBlockBreakingInfo(int entityId, BlockPos pos, int progress)`
+- L546: `public void syncGlobalEvent(int eventId, BlockPos pos, int data)`
+- L551: `public void syncWorldEvent(@Nullable PlayerEntity player, int eventId, BlockPos pos, int data)`
+- L567: `public void addParticle(ParticleEffect parameters, double x, double y, double z, double velocityX, double velocityY, double velocityZ)`
+- L572: `public void addParticle(ParticleEffect parameters, boolean alwaysSpawn, double x, double y, double z, double velocityX, double velocityY, double velocityZ)`
+- L577: `public void addImportantParticle(ParticleEffect parameters, double x, double y, double z, double velocityX, double velocityY, double velocityZ)`
+- L582: `public void addImportantParticle(ParticleEffect parameters, boolean alwaysSpawn, double x, double y, double z, double velocityX, double velocityY, double velocityZ)`
+- L586: `public List<AbstractClientPlayerEntity> getPlayers()`
+- L591: `public RegistryEntry<Biome> getGeneratorStoredBiome(int biomeX, int biomeY, int biomeZ)`
+- L595: `public float getSkyBrightness(float tickDelta)`
+- L604: `public Vec3d getSkyColor(Vec3d cameraPos, float tickDelta)`
+- L643: `public Vec3d getCloudsColor(float tickDelta)`
+- L672: `public float method_23787(float $$0)`
+- L679: `public int getLightningTicksLeft()`
+- L684: `public void setLightningTicksLeft(int lightningTicksLeft)`
+- L689: `public float getBrightness(Direction direction, boolean shaded)`
+- L714: `public int getColor(BlockPos pos, ColorResolver colorResolver)`
+- L719: `public int calculateColor(BlockPos pos, ColorResolver colorResolver)`
+- L740: `public void setSpawnPos(BlockPos pos, float angle)`
+- L744: `public String toString()`
+- L749: `public Properties getLevelProperties()`
+- L754: `public void emitGameEvent(GameEvent event, Vec3d emitterPos, GameEvent.Emitter emitter)`
+- L757: `protected Map<String, MapState> getMapStates()`
+- L761: `protected void putMapStates(Map<String, MapState> mapStates)`
+- L766: `protected EntityLookup<Entity> getEntityLookup()`
+- L771: `public String asString()`
+- L776: `public void addBlockBreakParticles(BlockPos pos, BlockState state)`
+- L780: `public void setSimulationDistance(int simulationDistance)`
+- L784: `public int getSimulationDistance()`
+- L789: `public FeatureSet getEnabledFeatures()`
+- L794: `public /* synthetic */ WorldProperties getLevelProperties()`
+- L799: `public /* synthetic */ ChunkManager getChunkManager()`
+
+## vanilla/net/minecraft/entity/Entity.java
+
+- L270: `public Entity(EntityType<?> type, World world)`
+- L291: `public boolean collidesWithStateAtPos(BlockPos pos, BlockState state)`
+- L297: `public int getTeamColorValue()`
+- L305: `public boolean isSpectator()`
+- L309: `public final void detach()`
+- L318: `public void updateTrackedPosition(double x, double y, double z)`
+- L322: `public TrackedPosition getTrackedPosition()`
+- L326: `public EntityType<?> getType()`
+- L331: `public int getId()`
+- L335: `public void setId(int id)`
+- L339: `public Set<String> getCommandTags()`
+- L343: `public boolean addCommandTag(String tag)`
+- L350: `public boolean removeScoreboardTag(String tag)`
+- L354: `public void kill()`
+- L359: `public final void discard()`
+- L363: `protected abstract void initDataTracker();`
+- L365: `public DataTracker getDataTracker()`
+- L369: `public boolean equals(Object o)`
+- L376: `public int hashCode()`
+- L380: `public void remove(RemovalReason reason)`
+- L384: `public void onRemoved()`
+- L387: `public void setPose(EntityPose pose)`
+- L391: `public EntityPose getPose()`
+- L395: `public boolean isInPose(EntityPose pose)`
+- L399: `public boolean isInRange(Entity entity, double radius)`
+- L403: `public boolean isInRange(Entity entity, double horizontalRadius, double verticalRadius)`
+- L410: `protected void setRotation(float yaw, float pitch)`
+- L415: `public final void setPosition(Vec3d pos)`
+- L419: `public void setPosition(double x, double y, double z)`
+- L424: `protected Box calculateBoundingBox()`
+- L428: `protected void refreshPosition()`
+- L432: `public void changeLookDirection(double cursorDeltaX, double cursorDeltaY)`
+- L446: `public void tick()`
+- L450: `public void baseTick()`
+- L502: `public void setOnFire(boolean onFire)`
+- L506: `public void attemptTickInVoid()`
+- L512: `public void resetPortalCooldown()`
+- L516: `public void setPortalCooldown(int portalCooldown)`
+- L520: `public int getPortalCooldown()`
+- L524: `public boolean hasPortalCooldown()`
+- L528: `protected void tickPortalCooldown()`
+- L534: `public int getMaxNetherPortalTime()`
+- L538: `public void setOnFireFromLava()`
+- L548: `public void setOnFireFor(int seconds)`
+- L558: `public void setFireTicks(int fireTicks)`
+- L562: `public int getFireTicks()`
+- L566: `public void extinguish()`
+- L570: `protected void tickInVoid()`
+- L574: `public boolean doesNotCollide(double offsetX, double offsetY, double offsetZ)`
+- L578: `private boolean doesNotCollide(Box box)`
+- L582: `public void setOnGround(boolean onGround)`
+- L587: `public void setOnGround(boolean onGround, Vec3d movement)`
+- L592: `public boolean isSupportedBy(BlockPos pos)`
+- L596: `protected void updateSupportingBlockPos(boolean onGround, @Nullable Vec3d movement)`
+- L617: `public boolean isOnGround()`
+- L621: `public void move(MovementType movementType, Vec3d movement)`
+- L724: `private boolean canClimb(BlockState state)`
+- L728: `private boolean stepOnBlock(BlockPos pos, BlockState state, boolean playSound, boolean emitEvent, Vec3d movement)`
+- L745: `protected boolean hasCollidedSoftly(Vec3d adjustedMovement)`
+- L749: `protected void tryCheckBlockCollision()`
+- L761: `protected void playExtinguishSound()`
+- L765: `public void extinguishWithSound()`
+- L772: `protected void addAirTravelEffects()`
+- L782: `public BlockPos getLandingPos()`
+- L786: `protected BlockPos getVelocityAffectingPos()`
+- L790: `public BlockPos getSteppingPos()`
+- L794: `protected BlockPos getPosWithYOffset(float offset)`
+- L812: `protected float getJumpVelocityMultiplier()`
+- L818: `protected float getVelocityMultiplier()`
+- L827: `protected Vec3d adjustMovementForSneaking(Vec3d movement, MovementType type)`
+- L831: `protected Vec3d adjustMovementForPiston(Vec3d movement)`
+- L855: `private double calculatePistonMovementFactor(Direction.Axis axis, double offsetFactor)`
+- L863: `private Vec3d adjustMovementForCollisions(Vec3d movement)`
+- L886: `public static Vec3d adjustMovementForCollisions(@Nullable Entity entity, Vec3d movement, Box entityBoundingBox, World world, List<VoxelShape> collisions)`
+- L901: `private static Vec3d adjustMovementForCollisions(Vec3d movement, Box entityBoundingBox, List<VoxelShape> collisions)`
+- L928: `protected float calculateNextStepSoundDistance()`
+- L932: `protected SoundEvent getSwimSound()`
+- L936: `protected SoundEvent getSplashSound()`
+- L940: `protected SoundEvent getHighSpeedSplashSound()`
+- L944: `protected void checkBlockCollision()`
+- L972: `protected void onBlockCollision(BlockState state)`
+- L975: `public void emitGameEvent(GameEvent event, @Nullable Entity entity)`
+- L979: `public void emitGameEvent(GameEvent event)`
+- L983: `private void playStepSounds(BlockPos pos, BlockState state)`
+- L990: `protected void playSwimSound()`
+- L998: `protected BlockPos getStepSoundPos(BlockPos pos)`
+- L1007: `protected void playCombinationStepSounds(BlockState primaryState, BlockState secondaryState)`
+- L1013: `protected void playSecondaryStepSound(BlockState state)`
+- L1018: `protected void playStepSound(BlockPos pos, BlockState state)`
+- L1023: `private boolean shouldPlayAmethystChimeSound(BlockState state)`
+- L1027: `private void playAmethystChimeSound()`
+- L1036: `protected void playSwimSound(float volume)`
+- L1040: `protected void addFlapEffects()`
+- L1043: `protected boolean isFlappingWings()`
+- L1047: `public void playSound(SoundEvent sound, float volume, float pitch)`
+- L1053: `public void playSoundIfNotSilent(SoundEvent event)`
+- L1059: `public boolean isSilent()`
+- L1063: `public void setSilent(boolean silent)`
+- L1067: `public boolean hasNoGravity()`
+- L1071: `public void setNoGravity(boolean noGravity)`
+- L1075: `protected MoveEffect getMoveEffect()`
+- L1079: `public boolean occludeVibrationSignals()`
+- L1083: `protected void fall(double heightDifference, boolean onGround, BlockState state, BlockPos landedPosition)`
+- L1095: `public boolean isFireImmune()`
+- L1099: `public boolean handleFallDamage(float fallDistance, float damageMultiplier, DamageSource damageSource)`
+- L1111: `public boolean isTouchingWater()`
+- L1115: `private boolean isBeingRainedOn()`
+- L1120: `private boolean isInsideBubbleColumn()`
+- L1124: `public boolean isTouchingWaterOrRain()`
+- L1128: `public boolean isWet()`
+- L1132: `public boolean isInsideWaterOrBubbleColumn()`
+- L1136: `public boolean isSubmergedInWater()`
+- L1140: `public void updateSwimming()`
+- L1148: `protected boolean updateWaterState()`
+- L1173: `private void updateSubmergedInWaterState()`
+- L1190: `protected void onSwimmingStart()`
+- L1219: `protected BlockState getLandingBlockState()`
+- L1223: `public BlockState getSteppingBlockState()`
+- L1227: `public boolean shouldSpawnSprintingParticles()`
+- L1231: `protected void spawnSprintingParticles()`
+- L1249: `public boolean isSubmergedIn(TagKey<Fluid> fluidTag)`
+- L1253: `public boolean isInLava()`
+- L1257: `public void updateVelocity(float speed, Vec3d movementInput)`
+- L1262: `private static Vec3d movementInputToVelocity(Vec3d movementInput, float speed, float yaw)`
+- L1274: `public float getBrightnessAtEyes()`
+- L1281: `public void updatePositionAndAngles(double x, double y, double z, float yaw, float pitch)`
+- L1289: `public void updatePosition(double x, double y, double z)`
+- L1298: `public void refreshPositionAfterTeleport(Vec3d pos)`
+- L1302: `public void refreshPositionAfterTeleport(double x, double y, double z)`
+- L1306: `public void refreshPositionAndAngles(BlockPos pos, float yaw, float pitch)`
+- L1310: `public void refreshPositionAndAngles(double x, double y, double z, float yaw, float pitch)`
+- L1318: `public final void resetPosition()`
+- L1332: `public float distanceTo(Entity entity)`
+- L1339: `public double squaredDistanceTo(double x, double y, double z)`
+- L1346: `public double squaredDistanceTo(Entity entity)`
+- L1350: `public double squaredDistanceTo(Vec3d vector)`
+- L1357: `public void onPlayerCollision(PlayerEntity player)`
+- L1360: `public void pushAwayFrom(Entity entity)`
+- L1391: `public void addVelocity(double deltaX, double deltaY, double deltaZ)`
+- L1396: `protected void scheduleVelocityUpdate()`
+- L1400: `public boolean damage(DamageSource source, float amount)`
+- L1408: `public final Vec3d getRotationVec(float tickDelta)`
+- L1412: `public float getPitch(float tickDelta)`
+- L1419: `public float getYaw(float tickDelta)`
+- L1426: `protected final Vec3d getRotationVector(float pitch, float yaw)`
+- L1436: `public final Vec3d getOppositeRotationVector(float tickDelta)`
+- L1440: `protected final Vec3d getOppositeRotationVector(float pitch, float yaw)`
+- L1444: `public final Vec3d getEyePos()`
+- L1448: `public final Vec3d getCameraPosVec(float tickDelta)`
+- L1455: `public Vec3d getClientCameraPosVec(float tickDelta)`
+- L1459: `public final Vec3d getLerpedPos(float delta)`
+- L1466: `public HitResult raycast(double maxDistance, float tickDelta, boolean includeFluids)`
+- L1473: `public boolean canBeHitByProjectile()`
+- L1477: `public boolean canHit()`
+- L1481: `public boolean isPushable()`
+- L1485: `public void updateKilledAdvancementCriterion(Entity entityKilled, int score, DamageSource damageSource)`
+- L1491: `public boolean shouldRender(double cameraX, double cameraY, double cameraZ)`
+- L1499: `public boolean shouldRender(double distance)`
+- L1507: `public boolean saveSelfNbt(NbtCompound nbt)`
+- L1520: `public boolean saveNbt(NbtCompound nbt)`
+- L1527: `public NbtCompound writeNbt(NbtCompound nbt)`
+- L1596: `public void readNbt(NbtCompound nbt)`
+- L1668: `protected boolean shouldSetPositionOnLoad()`
+- L1673: `protected final String getSavedEntityId()`
+- L1679: `protected abstract void readCustomDataFromNbt(NbtCompound var1);`
+- L1681: `protected abstract void writeCustomDataToNbt(NbtCompound var1);`
+- L1683: `protected NbtList toNbtList(double ... values)`
+- L1691: `protected NbtList toNbtList(float ... values)`
+- L1700: `public ItemEntity dropItem(ItemConvertible item)`
+- L1705: `public ItemEntity dropItem(ItemConvertible item, int yOffset)`
+- L1710: `public ItemEntity dropStack(ItemStack stack)`
+- L1715: `public ItemEntity dropStack(ItemStack stack, float yOffset)`
+- L1728: `public boolean isAlive()`
+- L1732: `public boolean isInsideWall()`
+- L1744: `public ActionResult interact(PlayerEntity player, Hand hand)`
+- L1748: `public boolean collidesWith(Entity other)`
+- L1752: `public boolean isCollidable()`
+- L1756: `public void tickRiding()`
+- L1765: `public final void updatePassengerPosition(Entity passenger)`
+- L1769: `protected void updatePassengerPosition(Entity passenger, PositionUpdater positionUpdater)`
+- L1777: `public void onPassengerLookAround(Entity passenger)`
+- L1780: `public double getHeightOffset()`
+- L1784: `public double getMountedHeightOffset()`
+- L1788: `public boolean startRiding(Entity entity)`
+- L1792: `public boolean isLiving()`
+- L1796: `public boolean startRiding(Entity entity, boolean force)`
+- L1823: `protected boolean canStartRiding(Entity entity)`
+- L1827: `protected boolean wouldPoseNotCollide(EntityPose pose)`
+- L1831: `public void removeAllPassengers()`
+- L1837: `public void dismountVehicle()`
+- L1845: `public void stopRiding()`
+- L1849: `protected void addPassenger(Entity passenger)`
+- L1867: `protected void removePassenger(Entity passenger)`
+- L1876: `protected boolean canAddPassenger(Entity passenger)`
+- L1880: `protected boolean couldAcceptPassenger()`
+- L1884: `public void updateTrackedPositionAndAngles(double x, double y, double z, float yaw, float pitch, int interpolationSteps, boolean interpolate)`
+- L1889: `public void updateTrackedHeadRotation(float yaw, int interpolationSteps)`
+- L1893: `public float getTargetingMargin()`
+- L1897: `public Vec3d getRotationVector()`
+- L1901: `public Vec3d getHandPosOffset(Item item)`
+- L1912: `public Vec2f getRotationClient()`
+- L1916: `public Vec3d getRotationVecClient()`
+- L1920: `public void setInNetherPortal(BlockPos pos)`
+- L1931: `protected void tickPortal()`
+- L1960: `public int getDefaultPortalCooldown()`
+- L1964: `public void setVelocityClient(double x, double y, double z)`
+- L1968: `public void onDamaged(DamageSource damageSource)`
+- L1971: `public void handleStatus(byte status)`
+- L1979: `public void animateDamage(float yaw)`
+- L1982: `public Iterable<ItemStack> getHandItems()`
+- L1986: `public Iterable<ItemStack> getArmorItems()`
+- L1990: `public Iterable<ItemStack> getItemsEquipped()`
+- L1994: `public void equipStack(EquipmentSlot slot, ItemStack stack)`
+- L1997: `public boolean isOnFire()`
+- L2002: `public boolean hasVehicle()`
+- L2006: `public boolean hasPassengers()`
+- L2010: `public boolean shouldDismountUnderwater()`
+- L2014: `public void setSneaking(boolean sneaking)`
+- L2018: `public boolean isSneaking()`
+- L2022: `public boolean bypassesSteppingEffects()`
+- L2026: `public boolean bypassesLandingEffects()`
+- L2030: `public boolean isSneaky()`
+- L2034: `public boolean isDescending()`
+- L2038: `public boolean isInSneakingPose()`
+- L2042: `public boolean isSprinting()`
+- L2046: `public void setSprinting(boolean sprinting)`
+- L2050: `public boolean isSwimming()`
+- L2054: `public boolean isInSwimmingPose()`
+- L2058: `public boolean isCrawling()`
+- L2062: `public void setSwimming(boolean swimming)`
+- L2066: `public final boolean isGlowingLocal()`
+- L2070: `public final void setGlowing(boolean glowing)`
+- L2075: `public boolean isGlowing()`
+- L2082: `public boolean isInvisible()`
+- L2086: `public boolean isInvisibleTo(PlayerEntity player)`
+- L2097: `public boolean isOnRail()`
+- L2101: `public void updateEventHandler(BiConsumer<EntityGameEventHandler<?>, ServerWorld> callback)`
+- L2105: `public AbstractTeam getScoreboardTeam()`
+- L2109: `public boolean isTeammate(Entity other)`
+- L2113: `public boolean isTeamPlayer(AbstractTeam team)`
+- L2120: `public void setInvisible(boolean invisible)`
+- L2124: `protected boolean getFlag(int index)`
+- L2128: `protected void setFlag(int index, boolean value)`
+- L2137: `public int getMaxAir()`
+- L2141: `public int getAir()`
+- L2145: `public void setAir(int air)`
+- L2149: `public int getFrozenTicks()`
+- L2153: `public void setFrozenTicks(int frozenTicks)`
+- L2157: `public float getFreezingScale()`
+- L2162: `public boolean isFrozen()`
+- L2166: `public int getMinFreezeDamageTicks()`
+- L2170: `public void onStruckByLightning(ServerWorld world, LightningEntity lightning)`
+- L2178: `public void onBubbleColumnSurfaceCollision(boolean drag)`
+- L2189: `public void onBubbleColumnCollision(boolean drag)`
+- L2201: `public boolean onKilledOther(ServerWorld world, LivingEntity other)`
+- L2205: `public void limitFallDistance()`
+- L2211: `public void onLanding()`
+- L2215: `protected void pushOutOfBlocks(double x, double y, double z)`
+- L2243: `public void slowMovement(BlockState state, Vec3d multiplier)`
+- L2248: `private static Text removeClickEvents(Text textComponent)`
+- L2257: `public Text getName()`
+- L2265: `protected Text getDefaultName()`
+- L2269: `public boolean isPartOf(Entity entity)`
+- L2273: `public float getHeadYaw()`
+- L2277: `public void setHeadYaw(float headYaw)`
+- L2280: `public void setBodyYaw(float bodyYaw)`
+- L2283: `public boolean isAttackable()`
+- L2287: `public boolean handleAttack(Entity attacker)`
+- L2291: `public String toString()`
+- L2300: `public boolean isInvulnerableTo(DamageSource damageSource)`
+- L2304: `public boolean isInvulnerable()`
+- L2308: `public void setInvulnerable(boolean invulnerable)`
+- L2312: `public void copyPositionAndRotation(Entity entity)`
+- L2316: `public void copyFrom(Entity original)`
+- L2325: `public Entity moveToWorld(ServerWorld destination)`
+- L2355: `protected void removeFromDimension()`
+- L2360: `protected TeleportTarget getTeleportTarget(ServerWorld destination)`
+- L2397: `protected Vec3d positionInPortal(Direction.Axis portalAxis, BlockLocating.Rectangle portalRect)`
+- L2401: `protected Optional<BlockLocating.Rectangle> getPortalRect(ServerWorld destWorld, BlockPos destPos, boolean destIsNether, WorldBorder worldBorder)`
+- L2405: `public boolean canUsePortals()`
+- L2409: `public float getEffectiveExplosionResistance(Explosion explosion, BlockView world, BlockPos pos, BlockState blockState, FluidState fluidState, float max)`
+- L2413: `public boolean canExplosionDestroyBlock(Explosion explosion, BlockView world, BlockPos pos, BlockState state, float explosionPower)`
+- L2417: `public int getSafeFallDistance()`
+- L2421: `public boolean canAvoidTraps()`
+- L2425: `public void populateCrashReport(CrashReportSection section)`
+- L2437: `public boolean doesRenderOnFire()`
+- L2441: `public void setUuid(UUID uuid)`
+- L2447: `public UUID getUuid()`
+- L2451: `public String getUuidAsString()`
+- L2455: `public String getEntityName()`
+- L2459: `public boolean isPushedByFluids()`
+- L2463: `public static double getRenderDistanceMultiplier()`
+- L2467: `public static void setRenderDistanceMultiplier(double value)`
+- L2472: `public Text getDisplayName()`
+- L2476: `public void setCustomName(@Nullable Text name)`
+- L2482: `public Text getCustomName()`
+- L2487: `public boolean hasCustomName()`
+- L2491: `public void setCustomNameVisible(boolean visible)`
+- L2495: `public boolean isCustomNameVisible()`
+- L2499: `public final void teleport(double destX, double destY, double destZ)`
+- L2509: `public boolean teleport(ServerWorld world, double destX, double destY, double destZ, Set<PositionFlag> flags, float yaw, float pitch)`
+- L2531: `public void requestTeleportAndDismount(double destX, double destY, double destZ)`
+- L2535: `public void requestTeleport(double destX, double destY, double destZ)`
+- L2543: `private void teleportPassengers()`
+- L2551: `public void requestTeleportOffset(double offsetX, double offsetY, double offsetZ)`
+- L2555: `public boolean shouldRenderName()`
+- L2559: `public void onDataTrackerUpdate(List<DataTracker.SerializedEntry<?>> dataEntries)`
+- L2562: `public void onTrackedDataSet(TrackedData<?> data)`
+- L2569: `protected void reinitDimensions()`
+- L2576: `public void calculateDimensions()`
+- L2594: `public Direction getHorizontalFacing()`
+- L2598: `public Direction getMovementDirection()`
+- L2602: `protected HoverEvent getHoverEvent()`
+- L2606: `public boolean canBeSpectated(ServerPlayerEntity spectator)`
+- L2611: `public final Box getBoundingBox()`
+- L2615: `public Box getVisibilityBoundingBox()`
+- L2619: `protected Box calculateBoundsForPose(EntityPose pos)`
+- L2627: `public final void setBoundingBox(Box boundingBox)`
+- L2631: `protected float getEyeHeight(EntityPose pose, EntityDimensions dimensions)`
+- L2635: `public float getEyeHeight(EntityPose pose)`
+- L2639: `public final float getStandingEyeHeight()`
+- L2643: `public Vec3d getLeashOffset(float tickDelta)`
+- L2647: `protected Vec3d getLeashOffset()`
+- L2651: `public StackReference getStackReference(int mappedIndex)`
+- L2656: `public void sendMessage(Text message)`
+- L2659: `public World getEntityWorld()`
+- L2664: `public MinecraftServer getServer()`
+- L2668: `public ActionResult interactAt(PlayerEntity player, Vec3d hitPos, Hand hand)`
+- L2672: `public boolean isImmuneToExplosion()`
+- L2676: `public void applyDamageEffects(LivingEntity attacker, Entity target)`
+- L2683: `public void onStartedTrackingBy(ServerPlayerEntity player)`
+- L2686: `public void onStoppedTrackingBy(ServerPlayerEntity player)`
+- L2689: `public float applyRotation(BlockRotation rotation)`
+- L2705: `public float applyMirror(BlockMirror mirror)`
+- L2718: `public boolean entityDataRequiresOperator()`
+- L2723: `public LivingEntity getControllingPassenger()`
+- L2727: `public final boolean hasControllingPassenger()`
+- L2731: `public final List<Entity> getPassengerList()`
+- L2736: `public Entity getFirstPassenger()`
+- L2740: `public boolean hasPassenger(Entity passenger)`
+- L2744: `public boolean hasPassenger(Predicate<Entity> predicate)`
+- L2752: `private Stream<Entity> streamIntoPassengers()`
+- L2756: `public Stream<Entity> streamSelfAndPassengers()`
+- L2760: `public Stream<Entity> streamPassengersAndSelf()`
+- L2764: `public Iterable<Entity> getPassengersDeep()`
+- L2768: `public boolean hasPlayerRider()`
+- L2772: `public Entity getRootVehicle()`
+- L2780: `public boolean isConnectedThroughVehicle(Entity entity)`
+- L2784: `public boolean hasPassengerDeep(Entity passenger)`
+- L2795: `public boolean isLogicalSideForUpdatingMovement()`
+- L2804: `public boolean canMoveVoluntarily()`
+- L2808: `protected static Vec3d getPassengerDismountOffset(double vehicleWidth, double passengerWidth, float passengerYaw)`
+- L2816: `public Vec3d updatePassengerForDismount(LivingEntity passenger)`
+- L2821: `public Entity getVehicle()`
+- L2826: `public Entity getControllingVehicle()`
+- L2830: `public PistonBehavior getPistonBehavior()`
+- L2834: `public SoundCategory getSoundCategory()`
+- L2838: `protected int getBurningDuration()`
+- L2842: `public ServerCommandSource getCommandSource()`
+- L2846: `protected int getPermissionLevel()`
+- L2850: `public boolean hasPermissionLevel(int permissionLevel)`
+- L2855: `public boolean shouldReceiveFeedback()`
+- L2860: `public boolean shouldTrackOutput()`
+- L2865: `public boolean shouldBroadcastConsoleToOps()`
+- L2869: `public void lookAt(EntityAnchorArgumentType.EntityAnchor anchorPoint, Vec3d target)`
+- L2882: `public boolean updateMovementInFluid(TagKey<Fluid> tag, double speed)`
+- L2937: `public boolean isRegionUnloaded()`
+- L2946: `public double getFluidHeight(TagKey<Fluid> fluid)`
+- L2950: `public double getSwimHeight()`
+- L2954: `public final float getWidth()`
+- L2958: `public final float getHeight()`
+- L2962: `public float getNameLabelHeight()`
+- L2966: `public Packet<ClientPlayPacketListener> createSpawnPacket()`
+- L2970: `public EntityDimensions getDimensions(EntityPose pose)`
+- L2974: `public Vec3d getPos()`
+- L2978: `public Vec3d getSyncedPos()`
+- L2983: `public BlockPos getBlockPos()`
+- L2987: `public BlockState getBlockStateAtPos()`
+- L2994: `public ChunkPos getChunkPos()`
+- L2998: `public Vec3d getVelocity()`
+- L3002: `public void setVelocity(Vec3d velocity)`
+- L3006: `public void addVelocity(Vec3d velocity)`
+- L3010: `public void setVelocity(double x, double y, double z)`
+- L3014: `public final int getBlockX()`
+- L3018: `public final double getX()`
+- L3022: `public double offsetX(double widthScale)`
+- L3026: `public double getParticleX(double widthScale)`
+- L3030: `public final int getBlockY()`
+- L3034: `public final double getY()`
+- L3038: `public double getBodyY(double heightScale)`
+- L3042: `public double getRandomBodyY()`
+- L3046: `public double getEyeY()`
+- L3050: `public final int getBlockZ()`
+- L3054: `public final double getZ()`
+- L3058: `public double offsetZ(double widthScale)`
+- L3062: `public double getParticleZ(double widthScale)`
+- L3066: `public final void setPos(double x, double y, double z)`
+- L3083: `public void checkDespawn()`
+- L3086: `public Vec3d getLeashPos(float delta)`
+- L3090: `public void onSpawnPacket(EntitySpawnS2CPacket packet)`
+- L3104: `public ItemStack getPickBlockStack()`
+- L3108: `public void setInPowderSnow(boolean inPowderSnow)`
+- L3112: `public boolean canFreeze()`
+- L3116: `public boolean shouldEscapePowderSnow()`
+- L3120: `public float getYaw()`
+- L3124: `public float getBodyYaw()`
+- L3128: `public void setYaw(float yaw)`
+- L3136: `public float getPitch()`
+- L3140: `public void setPitch(float pitch)`
+- L3148: `public boolean canSprintAsVehicle()`
+- L3152: `public float getStepHeight()`
+- L3156: `public void setStepHeight(float stepHeight)`
+- L3160: `public final boolean isRemoved()`
+- L3165: `public RemovalReason getRemovalReason()`
+- L3170: `public final void setRemoved(RemovalReason reason)`
+- L3181: `protected void unsetRemoved()`
+- L3186: `public void setChangeListener(EntityChangeListener changeListener)`
+- L3191: `public boolean shouldSave()`
+- L3202: `public boolean isPlayer()`
+- L3206: `public boolean canModifyAt(World world, BlockPos pos)`
+- L3210: `public World getWorld()`
+- L3214: `protected void setWorld(World world)`
+- L3218: `public DamageSources getDamageSources()`
+
+## vanilla/net/minecraft/entity/LivingEntity.java
+
+- L269: `protected LivingEntity(EntityType<? extends LivingEntity> $$0, World $$1)`
+- L284: `public Brain<?> getBrain()`
+- L288: `protected Brain.Profile<?> createBrainProfile()`
+- L292: `protected Brain<?> deserializeBrain(Dynamic<?> dynamic)`
+- L297: `public void kill()`
+- L301: `public boolean canTarget(EntityType<?> type)`
+- L306: `protected void initDataTracker()`
+- L316: `public static DefaultAttributeContainer.Builder createLivingAttributes()`
+- L321: `protected void fall(double heightDifference, boolean onGround, BlockState state, BlockPos landedPosition)`
+- L352: `public boolean canBreatheInWater()`
+- L356: `public float getLeaningPitch(float tickDelta)`
+- L361: `public void baseTick()`
+- L450: `public boolean shouldDisplaySoulSpeedEffects()`
+- L454: `protected void displaySoulSpeedEffects()`
+- L461: `protected boolean isOnSoulSpeedBlock()`
+- L466: `protected float getVelocityMultiplier()`
+- L473: `protected boolean shouldRemoveSoulSpeedBoost(BlockState landingState)`
+- L477: `protected void removeSoulSpeedBoost()`
+- L487: `protected void addSoulSpeedBoostIfNeeded()`
+- L502: `protected void removePowderSnowSlow()`
+- L512: `protected void addPowderSnowSlowIfNeeded()`
+- L524: `protected void applyMovementEffects(BlockPos pos)`
+- L535: `public boolean isBaby()`
+- L539: `public float getScaleFactor()`
+- L543: `protected boolean shouldSwimInFluids()`
+- L547: `protected void updatePostDeath()`
+- L555: `public boolean shouldDropXp()`
+- L559: `protected boolean shouldDropLoot()`
+- L563: `protected int getNextAirUnderwater(int air)`
+- L571: `protected int getNextAirOnLand(int air)`
+- L575: `public int getXpToDrop()`
+- L579: `protected boolean shouldAlwaysDropXp()`
+- L583: `public Random getRandom()`
+- L588: `public LivingEntity getAttacker()`
+- L593: `public LivingEntity getLastAttacker()`
+- L597: `public int getLastAttackedTime()`
+- L601: `public void setAttacking(@Nullable PlayerEntity attacking)`
+- L606: `public void setAttacker(@Nullable LivingEntity attacker)`
+- L612: `public LivingEntity getAttacking()`
+- L616: `public int getLastAttackTime()`
+- L620: `public void onAttacking(Entity target)`
+- L625: `public int getDespawnCounter()`
+- L629: `public void setDespawnCounter(int despawnCounter)`
+- L633: `public boolean hasNoDrag()`
+- L637: `public void setNoDrag(boolean noDrag)`
+- L641: `protected boolean isArmorSlot(EquipmentSlot slot)`
+- L645: `public void onEquipStack(EquipmentSlot slot, ItemStack oldStack, ItemStack newStack)`
+- L663: `public void remove(Entity.RemovalReason reason)`
+- L669: `public void writeCustomDataToNbt(NbtCompound nbt)`
+- L694: `public void readCustomDataFromNbt(NbtCompound nbt)`
+- L739: `protected void tickStatusEffects()`
+- L786: `protected void updatePotionVisibility()`
+- L798: `private void updateGlowing()`
+- L805: `public double getAttackDistanceScalingFactor(@Nullable Entity entity)`
+- L827: `public boolean canTarget(LivingEntity target)`
+- L834: `public boolean isTarget(LivingEntity entity, TargetPredicate predicate)`
+- L838: `public boolean canTakeDamage()`
+- L842: `public boolean isPartOfGame()`
+- L846: `public static boolean containsOnlyAmbientEffects(Collection<StatusEffectInstance> effects)`
+- L854: `protected void clearPotionSwirls()`
+- L859: `public boolean clearStatusEffects()`
+- L873: `public Collection<StatusEffectInstance> getStatusEffects()`
+- L877: `public Map<StatusEffect, StatusEffectInstance> getActiveStatusEffects()`
+- L881: `public boolean hasStatusEffect(StatusEffect effect)`
+- L886: `public StatusEffectInstance getStatusEffect(StatusEffect effect)`
+- L890: `public final boolean addStatusEffect(StatusEffectInstance effect)`
+- L894: `public boolean addStatusEffect(StatusEffectInstance effect, @Nullable Entity source)`
+- L911: `public boolean canHaveStatusEffect(StatusEffectInstance effect)`
+- L916: `public void setStatusEffect(StatusEffectInstance effect, @Nullable Entity source)`
+- L928: `public boolean isUndead()`
+- L933: `public StatusEffectInstance removeStatusEffectInternal(@Nullable StatusEffect type)`
+- L937: `public boolean removeStatusEffect(StatusEffect type)`
+- L946: `protected void onStatusEffectApplied(StatusEffectInstance effect, @Nullable Entity source)`
+- L954: `public void sendEffectToControllingPlayer(StatusEffectInstance effect)`
+- L962: `protected void onStatusEffectUpgraded(StatusEffectInstance effect, boolean reapplyEffect, @Nullable Entity source)`
+- L974: `protected void onStatusEffectRemoved(StatusEffectInstance effect)`
+- L986: `public void heal(float amount)`
+- L993: `public float getHealth()`
+- L997: `public void setHealth(float health)`
+- L1001: `public boolean isDead()`
+- L1006: `public boolean damage(DamageSource source, float amount)`
+- L1130: `protected void takeShieldHit(LivingEntity attacker)`
+- L1134: `protected void knockback(LivingEntity target)`
+- L1138: `private boolean tryUseTotem(DamageSource source)`
+- L1167: `public DamageSource getRecentDamageSource()`
+- L1174: `protected void playHurtSound(DamageSource source)`
+- L1181: `public boolean blockedByShield(DamageSource source)`
+- L1200: `private void playEquipmentBreakEffects(ItemStack stack)`
+- L1209: `public void onDeath(DamageSource damageSource)`
+- L1239: `protected void onKilledBy(@Nullable LivingEntity adversary)`
+- L1260: `protected void drop(DamageSource source)`
+- L1278: `protected void dropInventory()`
+- L1281: `protected void dropXp()`
+- L1287: `protected void dropEquipment(DamageSource source, int lootingMultiplier, boolean allowDrops)`
+- L1290: `public Identifier getLootTable()`
+- L1294: `public long getLootTableSeed()`
+- L1298: `protected void dropLoot(DamageSource damageSource, boolean causedByPlayer)`
+- L1309: `public void takeKnockback(double strength, double x, double z)`
+- L1319: `public void tiltScreen(double deltaX, double deltaZ)`
+- L1323: `protected SoundEvent getHurtSound(DamageSource source)`
+- L1328: `protected SoundEvent getDeathSound()`
+- L1332: `private SoundEvent getFallSound(int distance)`
+- L1336: `public void disableExperienceDropping()`
+- L1340: `public boolean isExperienceDroppingDisabled()`
+- L1344: `protected Vec3d getAttackPos()`
+- L1353: `public float getDamageTiltYaw()`
+- L1357: `public FallSounds getFallSounds()`
+- L1361: `protected SoundEvent getDrinkSound(ItemStack stack)`
+- L1365: `public SoundEvent getEatSound(ItemStack stack)`
+- L1369: `public Optional<BlockPos> getClimbingPos()`
+- L1373: `public boolean isClimbing()`
+- L1390: `private boolean canEnterTrapdoor(BlockPos pos, BlockState state)`
+- L1396: `public boolean isAlive()`
+- L1401: `public boolean handleFallDamage(float fallDistance, float damageMultiplier, DamageSource damageSource)`
+- L1413: `protected int computeFallDamage(float fallDistance, float damageMultiplier)`
+- L1422: `protected void playBlockFallSound()`
+- L1437: `public void animateDamage(float yaw)`
+- L1441: `public int getArmor()`
+- L1445: `protected void damageArmor(DamageSource source, float amount)`
+- L1448: `protected void damageHelmet(DamageSource source, float amount)`
+- L1451: `protected void damageShield(float amount)`
+- L1454: `protected float applyArmorToDamage(DamageSource source, float amount)`
+- L1462: `protected float modifyAppliedDamage(DamageSource source, float amount)`
+- L1491: `protected void applyDamage(DamageSource source, float amount)`
+- L1514: `public DamageTracker getDamageTracker()`
+- L1519: `public LivingEntity getPrimeAdversary()`
+- L1529: `public final float getMaxHealth()`
+- L1533: `public final int getStuckArrowCount()`
+- L1537: `public final void setStuckArrowCount(int stuckArrowCount)`
+- L1541: `public final int getStingerCount()`
+- L1545: `public final void setStingerCount(int stingerCount)`
+- L1549: `private int getHandSwingDuration()`
+- L1559: `public void swingHand(Hand hand)`
+- L1563: `public void swingHand(Hand hand, boolean fromServerPlayer)`
+- L1581: `public void onDamaged(DamageSource damageSource)`
+- L1595: `public void handleStatus(byte status)`
+- L1671: `private void addDeathParticles()`
+- L1680: `private void swapHandStacks()`
+- L1687: `protected void tickInVoid()`
+- L1691: `protected void tickHandSwing()`
+- L1706: `public EntityAttributeInstance getAttributeInstance(EntityAttribute attribute)`
+- L1710: `public double getAttributeValue(RegistryEntry<EntityAttribute> attribute)`
+- L1714: `public double getAttributeValue(EntityAttribute attribute)`
+- L1718: `public double getAttributeBaseValue(RegistryEntry<EntityAttribute> attribute)`
+- L1722: `public double getAttributeBaseValue(EntityAttribute attribute)`
+- L1726: `public AttributeContainer getAttributes()`
+- L1730: `public EntityGroup getGroup()`
+- L1734: `public ItemStack getMainHandStack()`
+- L1738: `public ItemStack getOffHandStack()`
+- L1742: `public boolean isHolding(Item item)`
+- L1746: `public boolean isHolding(Predicate<ItemStack> predicate)`
+- L1750: `public ItemStack getStackInHand(Hand hand)`
+- L1760: `public void setStackInHand(Hand hand, ItemStack stack)`
+- L1770: `public boolean hasStackEquipped(EquipmentSlot slot)`
+- L1775: `public abstract Iterable<ItemStack> getArmorItems();`
+- L1777: `public abstract ItemStack getEquippedStack(EquipmentSlot var1);`
+- L1780: `public abstract void equipStack(EquipmentSlot var1, ItemStack var2);`
+- L1782: `protected void processEquippedStack(ItemStack stack)`
+- L1789: `public float getArmorVisibility()`
+- L1803: `public void setSprinting(boolean sprinting)`
+- L1814: `protected float getSoundVolume()`
+- L1818: `public float getSoundPitch()`
+- L1825: `protected boolean isImmobile()`
+- L1830: `public void pushAwayFrom(Entity entity)`
+- L1836: `private void onDismounted(Entity vehicle)`
+- L1850: `public boolean shouldRenderName()`
+- L1854: `protected float getJumpVelocity()`
+- L1858: `public float getJumpBoostVelocityModifier()`
+- L1862: `protected void jump()`
+- L1872: `protected void knockDownwards()`
+- L1876: `protected void swimUpward(TagKey<Fluid> fluid)`
+- L1880: `protected float getBaseMovementSpeedMultiplier()`
+- L1884: `public boolean canWalkOnFluid(FluidState state)`
+- L1888: `public void travel(Vec3d movementInput)`
+- L2004: `private void travelControlled(PlayerEntity controllingPlayer, Vec3d movementInput)`
+- L2017: `protected void tickControlled(PlayerEntity controllingPlayer, Vec3d movementInput)`
+- L2020: `protected Vec3d getControlledMovementInput(PlayerEntity controllingPlayer, Vec3d movementInput)`
+- L2024: `protected float getSaddledSpeed(PlayerEntity controllingPlayer)`
+- L2028: `public void updateLimbs(boolean flutter)`
+- L2033: `protected void updateLimbs(float posDelta)`
+- L2038: `public Vec3d applyMovementInput(Vec3d movementInput, float slipperiness)`
+- L2049: `public Vec3d applyFluidMovingSpeed(double gravity, boolean falling, Vec3d motion)`
+- L2062: `private Vec3d applyClimbingSpeed(Vec3d motion)`
+- L2077: `private float getMovementSpeed(float slipperiness)`
+- L2084: `protected float getOffGroundSpeed()`
+- L2088: `public float getMovementSpeed()`
+- L2092: `public void setMovementSpeed(float movementSpeed)`
+- L2096: `public boolean tryAttack(Entity target)`
+- L2102: `public void tick()`
+- L2195: `private void sendEquipmentChanges()`
+- L2209: `private Map<EquipmentSlot, ItemStack> getEquipmentChanges()`
+- L2241: `public boolean areItemsDifferent(ItemStack stack, ItemStack stack2)`
+- L2245: `private void checkHandStackSwap(Map<EquipmentSlot, ItemStack> equipmentChanges)`
+- L2257: `private void sendEquipmentChanges(Map<EquipmentSlot, ItemStack> equipmentChanges)`
+- L2275: `private ItemStack getSyncedArmorStack(EquipmentSlot slot)`
+- L2279: `private void setSyncedArmorStack(EquipmentSlot slot, ItemStack armor)`
+- L2283: `private ItemStack getSyncedHandStack(EquipmentSlot slot)`
+- L2287: `private void setSyncedHandStack(EquipmentSlot slot, ItemStack stack)`
+- L2291: `protected float turnHead(float bodyRotation, float headRotation)`
+- L2309: `public void tickMovement()`
+- L2427: `public boolean hurtByWater()`
+- L2431: `private void tickFallFlying()`
+- L2456: `protected void tickNewAi()`
+- L2459: `protected void tickCramming()`
+- L2484: `protected void tickRiptide(Box a, Box b)`
+- L2504: `protected void pushAway(Entity entity)`
+- L2508: `protected void attackLivingEntity(LivingEntity target)`
+- L2511: `public boolean isUsingRiptide()`
+- L2516: `public void stopRiding()`
+- L2525: `public void tickRiding()`
+- L2533: `public void updateTrackedPositionAndAngles(double x, double y, double z, float yaw, float pitch, int interpolationSteps, boolean interpolate)`
+- L2543: `public void updateTrackedHeadRotation(float yaw, int interpolationSteps)`
+- L2548: `public void setJumping(boolean jumping)`
+- L2552: `public void triggerItemPickedUpByEntityCriteria(ItemEntity item)`
+- L2559: `public void sendPickup(Entity item, int count)`
+- L2565: `public boolean canSee(Entity entity)`
+- L2578: `public float getYaw(float tickDelta)`
+- L2585: `public float getHandSwingProgress(float tickDelta)`
+- L2594: `public boolean canHit()`
+- L2599: `public boolean isPushable()`
+- L2604: `public float getHeadYaw()`
+- L2609: `public void setHeadYaw(float headYaw)`
+- L2614: `public void setBodyYaw(float bodyYaw)`
+- L2619: `protected Vec3d positionInPortal(Direction.Axis portalAxis, BlockLocating.Rectangle portalRect)`
+- L2623: `public static Vec3d positionInPortal(Vec3d pos)`
+- L2627: `public float getAbsorptionAmount()`
+- L2631: `public void setAbsorptionAmount(float amount)`
+- L2638: `public void enterCombat()`
+- L2641: `public void endCombat()`
+- L2644: `protected void markEffectsDirty()`
+- L2648: `public abstract Arm getMainArm();`
+- L2650: `public boolean isUsingItem()`
+- L2654: `public Hand getActiveHand()`
+- L2658: `private void tickActiveItemStack()`
+- L2669: `protected void tickItemStackUsage(ItemStack stack)`
+- L2679: `private boolean shouldSpawnConsumptionEffects()`
+- L2686: `private void updateLeaningPitch()`
+- L2691: `protected void setLivingFlag(int mask, boolean value)`
+- L2697: `public void setCurrentHand(Hand hand)`
+- L2712: `public void onTrackedDataSet(TrackedData<?> data)`
+- L2732: `public void lookAt(EntityAnchorArgumentType.EntityAnchor anchorPoint, Vec3d target)`
+- L2738: `protected void spawnConsumptionEffects(ItemStack stack, int particleCount)`
+- L2751: `private void spawnItemParticles(ItemStack stack, int count)`
+- L2765: `protected void consumeItem()`
+- L2784: `public ItemStack getActiveItem()`
+- L2788: `public int getItemUseTimeLeft()`
+- L2792: `public int getItemUseTime()`
+- L2799: `public void stopUsingItem()`
+- L2809: `public void clearActiveItem()`
+- L2821: `public boolean isBlocking()`
+- L2832: `public boolean isHoldingOntoLadder()`
+- L2836: `public boolean isFallFlying()`
+- L2841: `public boolean isInSwimmingPose()`
+- L2845: `public int getRoll()`
+- L2849: `public boolean teleport(double x, double y, double z, boolean particleEffects)`
+- L2889: `public boolean isAffectedBySplashPotions()`
+- L2893: `public boolean isMobOrPlayer()`
+- L2897: `public void setNearbySongPlaying(BlockPos songPosition, boolean playing)`
+- L2900: `public boolean canEquip(ItemStack stack)`
+- L2905: `public EntityDimensions getDimensions(EntityPose pose)`
+- L2909: `public ImmutableList<EntityPose> getPoses()`
+- L2913: `public Box getBoundingBox(EntityPose pose)`
+- L2919: `public boolean canUsePortals()`
+- L2923: `public Optional<BlockPos> getSleepingPosition()`
+- L2927: `public void setSleepingPosition(BlockPos pos)`
+- L2931: `public void clearSleepingPosition()`
+- L2935: `public boolean isSleeping()`
+- L2939: `public void sleep(BlockPos pos)`
+- L2954: `private void setPositionInBed(BlockPos pos)`
+- L2958: `private boolean isSleepingInBed()`
+- L2962: `public void wakeUp()`
+- L2986: `public Direction getSleepingDirection()`
+- L2992: `public boolean isInsideWall()`
+- L2997: `protected final float getEyeHeight(EntityPose pose, EntityDimensions dimensions)`
+- L3001: `protected float getActiveEyeHeight(EntityPose pose, EntityDimensions dimensions)`
+- L3005: `public ItemStack getProjectileType(ItemStack stack)`
+- L3009: `public ItemStack eatFood(World world, ItemStack stack)`
+- L3021: `private void applyFoodEffects(ItemStack stack, World world, LivingEntity targetEntity)`
+- L3032: `private static byte getEquipmentBreakStatus(EquipmentSlot slot)`
+- L3056: `public void sendEquipmentBreakStatus(EquipmentSlot slot)`
+- L3060: `public void sendToolBreakStatus(Hand hand)`
+- L3065: `public Box getVisibilityBoundingBox()`
+- L3073: `public static EquipmentSlot getPreferredEquipmentSlot(ItemStack stack)`
+- L3081: `private static StackReference getStackReference(LivingEntity entity, EquipmentSlot slot)`
+- L3089: `private static EquipmentSlot getEquipmentSlot(int slotId)`
+- L3112: `public StackReference getStackReference(int mappedIndex)`
+- L3121: `public boolean canFreeze()`
+- L3130: `public boolean isGlowing()`
+- L3135: `public float getBodyYaw()`
+- L3140: `public void onSpawnPacket(EntitySpawnS2CPacket packet)`
+- L3157: `public boolean disablesShield()`
+- L3162: `public float getStepHeight()`
+- L3167: `public record FallSounds(SoundEvent small, SoundEvent big)`
+
+## vanilla/net/minecraft/entity/player/PlayerEntity.java
+
+- L194: `public PlayerEntity(World world, BlockPos pos, float yaw, GameProfile gameProfile)`
+- L204: `public boolean isBlockBreakingRestricted(World world, BlockPos pos, GameMode gameMode)`
+- L218: `public static DefaultAttributeContainer.Builder createPlayerAttributes()`
+- L223: `protected void initDataTracker()`
+- L234: `public void tick()`
+- L296: `public boolean shouldCancelInteraction()`
+- L300: `protected boolean shouldDismount()`
+- L304: `protected boolean clipAtLedge()`
+- L308: `protected boolean updateWaterSubmersionState()`
+- L313: `private void updateTurtleHelmet()`
+- L320: `protected ItemCooldownManager createCooldownManager()`
+- L324: `private void updateCapeAngles()`
+- L355: `protected void updatePose()`
+- L385: `public int getMaxNetherPortalTime()`
+- L390: `protected SoundEvent getSwimSound()`
+- L395: `protected SoundEvent getSplashSound()`
+- L400: `protected SoundEvent getHighSpeedSplashSound()`
+- L405: `public int getDefaultPortalCooldown()`
+- L410: `public void playSound(SoundEvent sound, float volume, float pitch)`
+- L414: `public void playSound(SoundEvent event, SoundCategory category, float volume, float pitch)`
+- L418: `public SoundCategory getSoundCategory()`
+- L423: `protected int getBurningDuration()`
+- L428: `public void handleStatus(byte status)`
+- L442: `private void spawnParticles(ParticleEffect parameters)`
+- L451: `protected void closeHandledScreen()`
+- L455: `protected void onHandledScreenClosed()`
+- L459: `public void tickRiding()`
+- L475: `protected void tickNewAi()`
+- L482: `public void tickMovement()`
+- L534: `private void updateShoulderEntity(@Nullable NbtCompound entityNbt)`
+- L545: `private void collideWithEntity(Entity entity)`
+- L549: `public int getScore()`
+- L553: `public void setScore(int score)`
+- L557: `public void addScore(int score)`
+- L562: `public void useRiptide(int riptideTicks)`
+- L571: `public void onDeath(DamageSource damageSource)`
+- L591: `protected void dropInventory()`
+- L599: `protected void vanishCursedItems()`
+- L608: `protected SoundEvent getHurtSound(DamageSource source)`
+- L613: `protected SoundEvent getDeathSound()`
+- L618: `public ItemEntity dropItem(ItemStack stack, boolean retainOwnership)`
+- L623: `public ItemEntity dropItem(ItemStack stack, boolean throwRandomly, boolean retainOwnership)`
+- L653: `public float getBlockBreakingSpeed(BlockState block)`
+- L695: `public boolean canHarvest(BlockState state)`
+- L700: `public void readCustomDataFromNbt(NbtCompound nbt)`
+- L733: `public void writeCustomDataToNbt(NbtCompound nbt)`
+- L757: `public boolean isInvulnerableTo(DamageSource damageSource)`
+- L777: `public boolean damage(DamageSource source, float amount)`
+- L809: `protected void takeShieldHit(LivingEntity attacker)`
+- L817: `public boolean canTakeDamage()`
+- L821: `public boolean shouldDamagePlayer(PlayerEntity player)`
+- L834: `protected void damageArmor(DamageSource source, float amount)`
+- L839: `protected void damageHelmet(DamageSource source, float amount)`
+- L844: `protected void damageShield(float amount)`
+- L868: `protected void applyDamage(DamageSource source, float amount)`
+- L893: `protected boolean isOnSoulSpeedBlock()`
+- L897: `public boolean shouldFilterText()`
+- L901: `public void openEditSignScreen(SignBlockEntity sign, boolean front)`
+- L904: `public void openCommandBlockMinecartScreen(CommandBlockExecutor commandBlockExecutor)`
+- L907: `public void openCommandBlockScreen(CommandBlockBlockEntity commandBlock)`
+- L910: `public void openStructureBlockScreen(StructureBlockBlockEntity structureBlock)`
+- L913: `public void openJigsawScreen(JigsawBlockEntity jigsaw)`
+- L916: `public void openHorseInventory(AbstractHorseEntity horse, Inventory inventory)`
+- L919: `public OptionalInt openHandledScreen(@Nullable NamedScreenHandlerFactory factory)`
+- L923: `public void sendTradeOffers(int syncId, TradeOfferList offers, int levelProgress, int experience, boolean leveled, boolean refreshable)`
+- L926: `public void useBook(ItemStack book, Hand hand)`
+- L929: `public ActionResult interact(Entity entity, Hand hand)`
+- L962: `public double getHeightOffset()`
+- L967: `public void dismountVehicle()`
+- L973: `protected boolean isImmobile()`
+- L978: `public boolean shouldSwimInFluids()`
+- L983: `protected Vec3d adjustMovementForSneaking(Vec3d movement, MovementType type)`
+- L1027: `private boolean method_30263()`
+- L1031: `public void attack(Entity target)`
+- L1160: `protected void attackLivingEntity(LivingEntity target)`
+- L1164: `public void disableShield(boolean sprinting)`
+- L1176: `public void addCritParticles(Entity target)`
+- L1179: `public void addEnchantedHitParticles(Entity target)`
+- L1182: `public void spawnSweepAttackParticles()`
+- L1190: `public void requestRespawn()`
+- L1194: `public void remove(Entity.RemovalReason reason)`
+- L1202: `public boolean isMainPlayer()`
+- L1206: `public GameProfile getGameProfile()`
+- L1210: `public PlayerInventory getInventory()`
+- L1214: `public PlayerAbilities getAbilities()`
+- L1218: `public void onPickupSlotClick(ItemStack cursorStack, ItemStack slotStack, ClickType clickType)`
+- L1221: `public boolean shouldCloseHandledScreenOnRespawn()`
+- L1225: `public Either<SleepFailureReason, Unit> trySleep(BlockPos pos)`
+- L1231: `public void wakeUp(boolean skipSleepTimer, boolean updateSleepingPlayers)`
+- L1240: `public void wakeUp()`
+- L1244: `public static Optional<Vec3d> findRespawnPosition(ServerWorld world, BlockPos pos, float angle, boolean forced, boolean alive)`
+- L1269: `public boolean canResetTimeBySleeping()`
+- L1273: `public int getSleepTimer()`
+- L1277: `public void sendMessage(Text message, boolean overlay)`
+- L1280: `public void incrementStat(Identifier stat)`
+- L1284: `public void increaseStat(Identifier stat, int amount)`
+- L1288: `public void incrementStat(Stat<?> stat)`
+- L1292: `public void increaseStat(Stat<?> stat, int amount)`
+- L1295: `public void resetStat(Stat<?> stat)`
+- L1298: `public int unlockRecipes(Collection<Recipe<?>> recipes)`
+- L1302: `public void onRecipeCrafted(Recipe<?> recipe, List<ItemStack> ingredients)`
+- L1305: `public void unlockRecipes(Identifier[] ids)`
+- L1308: `public int lockRecipes(Collection<Recipe<?>> recipes)`
+- L1313: `public void jump()`
+- L1324: `public void travel(Vec3d movementInput)`
+- L1351: `public void updateSwimming()`
+- L1359: `protected boolean doesNotSuffocate(BlockPos pos)`
+- L1364: `public float getMovementSpeed()`
+- L1368: `public void increaseTravelMotionStats(double dx, double dy, double dz)`
+- L1419: `private void increaseRidingMotionStats(double dx, double dy, double dz)`
+- L1438: `public boolean handleFallDamage(float fallDistance, float damageMultiplier, DamageSource damageSource)`
+- L1448: `public boolean checkFallFlying()`
+- L1457: `public void startFallFlying()`
+- L1461: `public void stopFallFlying()`
+- L1467: `protected void onSwimmingStart()`
+- L1474: `protected void playStepSound(BlockPos pos, BlockState state)`
+- L1494: `public LivingEntity.FallSounds getFallSounds()`
+- L1499: `public boolean onKilledOther(ServerWorld world, LivingEntity other)`
+- L1505: `public void slowMovement(BlockState state, Vec3d multiplier)`
+- L1511: `public void addExperience(int experience)`
+- L1532: `public int getEnchantmentTableSeed()`
+- L1536: `public void applyEnchantmentCosts(ItemStack enchantedItem, int experienceLevels)`
+- L1546: `public void addExperienceLevels(int levels)`
+- L1560: `public int getNextLevelExperience()`
+- L1570: `public void addExhaustion(float exhaustion)`
+- L1579: `public Optional<SculkShriekerWarningManager> getSculkShriekerWarningManager()`
+- L1583: `public HungerManager getHungerManager()`
+- L1587: `public boolean canConsume(boolean ignoreHunger)`
+- L1591: `public boolean canFoodHeal()`
+- L1595: `public boolean canModifyBlocks()`
+- L1599: `public boolean canPlaceOn(BlockPos pos, Direction facing, ItemStack stack)`
+- L1609: `public int getXpToDrop()`
+- L1621: `protected boolean shouldAlwaysDropXp()`
+- L1626: `public boolean shouldRenderName()`
+- L1631: `protected Entity.MoveEffect getMoveEffect()`
+- L1635: `public void sendAbilitiesUpdate()`
+- L1639: `public Text getName()`
+- L1643: `public EnderChestInventory getEnderChestInventory()`
+- L1648: `public ItemStack getEquippedStack(EquipmentSlot slot)`
+- L1662: `protected boolean isArmorSlot(EquipmentSlot slot)`
+- L1667: `public void equipStack(EquipmentSlot slot, ItemStack stack)`
+- L1678: `public boolean giveItemStack(ItemStack stack)`
+- L1683: `public Iterable<ItemStack> getHandItems()`
+- L1688: `public Iterable<ItemStack> getArmorItems()`
+- L1692: `public boolean addShoulderEntity(NbtCompound entityNbt)`
+- L1709: `protected void dropShoulderEntities()`
+- L1718: `private void dropShoulderEntity(NbtCompound entityNbt)`
+- L1731: `public abstract boolean isSpectator();`
+- L1734: `public boolean canBeHitByProjectile()`
+- L1739: `public boolean isSwimming()`
+- L1743: `public abstract boolean isCreative();`
+- L1746: `public boolean isPushedByFluids()`
+- L1750: `public Scoreboard getScoreboard()`
+- L1755: `public Text getDisplayName()`
+- L1760: `private MutableText addTellClickEvent(MutableText component)`
+- L1766: `public String getEntityName()`
+- L1771: `public float getActiveEyeHeight(EntityPose pose, EntityDimensions dimensions)`
+- L1786: `public void setAbsorptionAmount(float amount)`
+- L1794: `public float getAbsorptionAmount()`
+- L1798: `public boolean isPartVisible(PlayerModelPart modelPart)`
+- L1803: `public StackReference getStackReference(int mappedIndex)`
+- L1814: `public boolean hasReducedDebugInfo()`
+- L1818: `public void setReducedDebugInfo(boolean reducedDebugInfo)`
+- L1823: `public void setFireTicks(int fireTicks)`
+- L1828: `public Arm getMainArm()`
+- L1832: `public void setMainArm(Arm arm)`
+- L1836: `public NbtCompound getShoulderEntityLeft()`
+- L1840: `protected void setShoulderEntityLeft(NbtCompound entityNbt)`
+- L1844: `public NbtCompound getShoulderEntityRight()`
+- L1848: `protected void setShoulderEntityRight(NbtCompound entityNbt)`
+- L1852: `public float getAttackCooldownProgressPerTick()`
+- L1856: `public float getAttackCooldownProgress(float baseTime)`
+- L1860: `public void resetLastAttackedTicks()`
+- L1864: `public ItemCooldownManager getItemCooldownManager()`
+- L1869: `protected float getVelocityMultiplier()`
+- L1873: `public float getLuck()`
+- L1877: `public boolean isCreativeLevelTwoOp()`
+- L1882: `public boolean canEquip(ItemStack stack)`
+- L1888: `public EntityDimensions getDimensions(EntityPose pose)`
+- L1893: `public ImmutableList<EntityPose> getPoses()`
+- L1898: `public ItemStack getProjectileType(ItemStack stack)`
+- L1917: `public ItemStack eatFood(World world, ItemStack stack)`
+- L1928: `protected boolean shouldRemoveSoulSpeedBoost(BlockState landingState)`
+- L1933: `public Vec3d getLeashPos(float delta)`
+- L1961: `public boolean isPlayer()`
+- L1965: `public boolean isUsingSpyglass()`
+- L1970: `public boolean shouldSave()`
+- L1974: `public Optional<GlobalPos> getLastDeathPos()`
+- L1978: `public void setLastDeathPos(Optional<GlobalPos> lastDeathPos)`
+- L1983: `public float getDamageTiltYaw()`
+- L1988: `public void animateDamage(float yaw)`
+- L1994: `public boolean canSprintAsVehicle()`
+- L1999: `protected float getOffGroundSpeed()`
+
+## vanilla/net/minecraft/server/network/ServerPlayNetworkHandler.java
+
+- L262: `public ServerPlayNetworkHandler(MinecraftServer server, ClientConnection connection, ServerPlayerEntity player)`
+- L275: `public void tick()`
+- L345: `public void syncWithPlayerPosition()`
+- L355: `public boolean isConnectionOpen()`
+- L359: `private boolean isHost()`
+- L363: `public void disconnect(Text reason)`
+- L369: `private <T, R> CompletableFuture<R> filterText(T text, BiFunction<TextStream, T, CompletableFuture<R>> filterer)`
+- L379: `private CompletableFuture<FilteredMessage> filterText(String text)`
+- L383: `private CompletableFuture<List<FilteredMessage>> filterTexts(List<String> texts)`
+- L388: `public void onPlayerInput(PlayerInputC2SPacket packet)`
+- L393: `private static boolean isMovementInvalid(double x, double y, double z, float yaw, float pitch)`
+- L397: `private static double clampHorizontal(double d)`
+- L401: `private static double clampVertical(double d)`
+- L406: `public void onVehicleMove(VehicleMoveC2SPacket packet)`
+- L472: `private boolean isEntityOnAir(Entity entity)`
+- L477: `public void onTeleportConfirm(TeleportConfirmC2SPacket packet)`
+- L496: `public void onRecipeBookData(RecipeBookDataC2SPacket packet)`
+- L502: `public void onRecipeCategoryOptions(RecipeCategoryOptionsC2SPacket packet)`
+- L508: `public void onAdvancementTab(AdvancementTabC2SPacket packet)`
+- L520: `public void onRequestCommandCompletions(RequestCommandCompletionsC2SPacket packet)`
+- L531: `public void onUpdateCommandBlock(UpdateCommandBlockC2SPacket packet)`
+- L592: `public void onUpdateCommandBlockMinecart(UpdateCommandBlockMinecartC2SPacket packet)`
+- L615: `public void onPickFromInventory(PickFromInventoryC2SPacket packet)`
+- L624: `public void onRenameItem(RenameItemC2SPacket packet)`
+- L638: `public void onUpdateBeacon(UpdateBeaconC2SPacket packet)`
+- L652: `public void onUpdateStructureBlock(UpdateStructureBlockC2SPacket packet)`
+- L706: `public void onUpdateJigsaw(UpdateJigsawC2SPacket packet)`
+- L727: `public void onJigsawGenerating(JigsawGeneratingC2SPacket packet)`
+- L741: `public void onSelectMerchantTrade(SelectMerchantTradeC2SPacket packet)`
+- L757: `public void onBookUpdate(BookUpdateC2SPacket packet)`
+- L770: `private void updateBookContent(List<FilteredMessage> pages, int slotId)`
+- L778: `private void addBook(FilteredMessage title, List<FilteredMessage> pages, int slotId)`
+- L799: `private void setTextToBook(List<FilteredMessage> messages, UnaryOperator<String> postProcessor, ItemStack book)`
+- L821: `public void onQueryEntityNbt(QueryEntityNbtC2SPacket packet)`
+- L834: `public void onQueryBlockNbt(QueryBlockNbtC2SPacket packet)`
+- L845: `public void onPlayerMove(PlayerMoveC2SPacket packet)`
+- L948: `private boolean isPlayerNotCollidingWithBlocks(WorldView world, Box box, double newX, double newY, double newZ)`
+- L959: `public void requestTeleport(double x, double y, double z, float yaw, float pitch)`
+- L963: `public void requestTeleport(double x, double y, double z, float yaw, float pitch, Set<PositionFlag> flags)`
+- L979: `public void onPlayerAction(PlayerActionC2SPacket packet)`
+- L1021: `private static boolean canPlace(ServerPlayerEntity player, ItemStack stack)`
+- L1030: `public void onPlayerInteractBlock(PlayerInteractBlockC2SPacket packet)`
+- L1074: `public void onPlayerInteractItem(PlayerInteractItemC2SPacket packet)`
+- L1091: `public void onSpectatorTeleport(SpectatorTeleportC2SPacket packet)`
+- L1104: `public void onResourcePackStatus(ResourcePackStatusC2SPacket packet)`
+- L1113: `public void onBoatPaddleState(BoatPaddleStateC2SPacket packet)`
+- L1123: `public void onPong(PlayPongC2SPacket packet)`
+- L1127: `public void onDisconnected(Text reason)`
+- L1141: `public void updateSequence(int sequence)`
+- L1149: `public void sendPacket(Packet<?> packet)`
+- L1153: `public void sendPacket(Packet<?> packet, @Nullable PacketCallbacks callbacks)`
+- L1166: `public void onUpdateSelectedSlot(UpdateSelectedSlotC2SPacket packet)`
+- L1180: `public void onChatMessage(ChatMessageC2SPacket packet)`
+- L1204: `public void onCommandExecution(CommandExecutionC2SPacket packet)`
+- L1221: `private void handleCommandExecution(CommandExecutionC2SPacket packet, LastSeenMessageList lastSeenMessages)`
+- L1236: `private void handleMessageChainException(MessageChain.MessageChainException exception)`
+- L1244: `private Map<String, SignedMessage> collectArgumentMessages(CommandExecutionC2SPacket packet, SignedArgumentList<?> arguments, LastSeenMessageList lastSeenMessages) throws MessageChain.MessageChainException`
+- L1254: `private ParseResults<ServerCommandSource> parse(String command)`
+- L1259: `private Optional<LastSeenMessageList> validateMessage(String message, Instant timestamp, LastSeenMessageList.Acknowledgment acknowledgment)`
+- L1277: `private Optional<LastSeenMessageList> validateAcknowledgment(LastSeenMessageList.Acknowledgment acknowledgment)`
+- L1289: `private boolean isInProperOrder(Instant timestamp)`
+- L1298: `private static boolean hasIllegalCharacter(String message)`
+- L1306: `private SignedMessage getSignedMessage(ChatMessageC2SPacket packet, LastSeenMessageList lastSeenMessages) throws MessageChain.MessageChainException`
+- L1311: `private void handleDecoratedMessage(SignedMessage message)`
+- L1316: `private void checkForSpam()`
+- L1327: `public void onMessageAcknowledgment(MessageAcknowledgmentC2SPacket packet)`
+- L1338: `public void onHandSwing(HandSwingC2SPacket packet)`
+- L1345: `public void onClientCommand(ClientCommandC2SPacket packet)`
+- L1409: `public void addPendingAcknowledgment(SignedMessage message)`
+- L1426: `public void sendChatMessage(SignedMessage message, MessageType.Parameters params)`
+- L1431: `public void sendProfilelessChatMessage(Text message, MessageType.Parameters params)`
+- L1435: `public SocketAddress getConnectionAddress()`
+- L1440: `public void onPlayerInteractEntity(PlayerInteractEntityC2SPacket packet)`
+- L1498: `public void onClientStatus(ClientStatusC2SPacket packet)`
+- L1526: `public void onCloseHandledScreen(CloseHandledScreenC2SPacket packet)`
+- L1532: `public void onClickSlot(ClickSlotC2SPacket packet)`
+- L1567: `public void onCraftRequest(CraftRequestC2SPacket packet)`
+- L1581: `public void onButtonClick(ButtonClickC2SPacket packet)`
+- L1598: `public void onCreativeInventoryAction(CreativeInventoryActionC2SPacket packet)`
+- L1628: `public void onUpdateSign(UpdateSignC2SPacket packet)`
+- L1636: `private void onSignUpdate(UpdateSignC2SPacket packet, List<FilteredMessage> signText)`
+- L1652: `public void onKeepAlive(KeepAliveC2SPacket packet)`
+- L1663: `public void onUpdatePlayerAbilities(UpdatePlayerAbilitiesC2SPacket packet)`
+- L1669: `public void onClientSettings(ClientSettingsC2SPacket packet)`
+- L1675: `public void onCustomPayload(CustomPayloadC2SPacket packet)`
+- L1679: `public void onUpdateDifficulty(UpdateDifficultyC2SPacket packet)`
+- L1688: `public void onUpdateDifficultyLock(UpdateDifficultyLockC2SPacket packet)`
+- L1697: `public void onPlayerSession(PlayerSessionC2SPacket packet)`
+- L1723: `private void setSession(PublicPlayerSession session)`
+- L1734: `public ServerPlayerEntity getPlayer()`
+- L1738: `private /* synthetic */ CompletableFuture method_45167(CompletableFuture $$0, CompletableFuture $$1, SignedMessage $$2, Executor executor)`
+
+## vanilla/net/minecraft/util/math/Box.java
+
+- L27: `public Box(double x1, double y1, double z1, double x2, double y2, double z2)`
+- L36: `public Box(BlockPos pos)`
+- L40: `public Box(BlockPos pos1, BlockPos pos2)`
+- L44: `public Box(Vec3d pos1, Vec3d pos2)`
+- L48: `public static Box from(BlockBox mutable)`
+- L52: `public static Box from(Vec3d pos)`
+- L56: `public Box withMinX(double minX)`
+- L60: `public Box withMinY(double minY)`
+- L64: `public Box withMinZ(double minZ)`
+- L68: `public Box withMaxX(double maxX)`
+- L72: `public Box withMaxY(double maxY)`
+- L76: `public Box withMaxZ(double maxZ)`
+- L80: `public double getMin(Direction.Axis axis)`
+- L84: `public double getMax(Direction.Axis axis)`
+- L88: `public boolean equals(Object o)`
+- L114: `public int hashCode()`
+- L130: `public Box shrink(double x, double y, double z)`
+- L155: `public Box stretch(Vec3d scale)`
+- L159: `public Box stretch(double x, double y, double z)`
+- L184: `public Box expand(double x, double y, double z)`
+- L194: `public Box expand(double value)`
+- L198: `public Box intersection(Box box)`
+- L208: `public Box union(Box box)`
+- L218: `public Box offset(double x, double y, double z)`
+- L222: `public Box offset(BlockPos blockPos)`
+- L226: `public Box offset(Vec3d vec)`
+- L230: `public boolean intersects(Box box)`
+- L234: `public boolean intersects(double minX, double minY, double minZ, double maxX, double maxY, double maxZ)`
+- L238: `public boolean intersects(Vec3d pos1, Vec3d pos2)`
+- L242: `public boolean contains(Vec3d pos)`
+- L246: `public boolean contains(double x, double y, double z)`
+- L250: `public double getAverageSideLength()`
+- L257: `public double getXLength()`
+- L261: `public double getYLength()`
+- L265: `public double getZLength()`
+- L269: `public Box contract(double x, double y, double z)`
+- L273: `public Box contract(double value)`
+- L277: `public Optional<Vec3d> raycast(Vec3d min, Vec3d max)`
+- L291: `public static BlockHitResult raycast(Iterable<Box> boxes, Vec3d from, Vec3d to, BlockPos pos)`
+- L308: `private static Direction traceCollisionSide(Box box, Vec3d intersectingVector, double[] traceDistanceResult, @Nullable Direction approachDirection, double deltaX, double deltaY, double deltaZ)`
+- L328: `private static Direction traceCollisionSide(double[] traceDistanceResult, @Nullable Direction approachDirection, double deltaX, double deltaY, double deltaZ, double begin, double minX, double maxX, double minZ, double maxZ, Direction resultDirection, double startX, double startY, double startZ)`
+- L339: `public double squaredMagnitude(Vec3d pos)`
+- L346: `public String toString()`
+- L350: `public boolean isNaN()`
+- L354: `public Vec3d getCenter()`
+- L358: `public static Box of(Vec3d center, double dx, double dy, double dz)`
+
+## vanilla/net/minecraft/util/math/Vec3d.java
+
+- L30: `public static Vec3d unpackRgb(int rgb)`
+- L37: `public static Vec3d of(Vec3i vec)`
+- L41: `public static Vec3d add(Vec3i vec, double deltaX, double deltaY, double deltaZ)`
+- L45: `public static Vec3d ofCenter(Vec3i vec)`
+- L49: `public static Vec3d ofBottomCenter(Vec3i vec)`
+- L53: `public static Vec3d ofCenter(Vec3i vec, double deltaY)`
+- L57: `public Vec3d(double x, double y, double z)`
+- L63: `public Vec3d(Vector3f vec)`
+- L67: `public Vec3d relativize(Vec3d vec)`
+- L71: `public Vec3d normalize()`
+- L79: `public double dotProduct(Vec3d vec)`
+- L83: `public Vec3d crossProduct(Vec3d vec)`
+- L87: `public Vec3d subtract(Vec3d vec)`
+- L91: `public Vec3d subtract(double x, double y, double z)`
+- L95: `public Vec3d add(Vec3d vec)`
+- L99: `public Vec3d add(double x, double y, double z)`
+- L103: `public boolean isInRange(Position pos, double radius)`
+- L107: `public double distanceTo(Vec3d vec)`
+- L114: `public double squaredDistanceTo(Vec3d vec)`
+- L121: `public double squaredDistanceTo(double x, double y, double z)`
+- L128: `public Vec3d multiply(double value)`
+- L132: `public Vec3d negate()`
+- L136: `public Vec3d multiply(Vec3d vec)`
+- L140: `public Vec3d multiply(double x, double y, double z)`
+- L144: `public Vec3d addRandom(Random random, float multiplier)`
+- L148: `public double length()`
+- L152: `public double lengthSquared()`
+- L156: `public double horizontalLength()`
+- L160: `public double horizontalLengthSquared()`
+- L164: `public boolean equals(Object o)`
+- L181: `public int hashCode()`
+- L191: `public String toString()`
+- L195: `public Vec3d lerp(Vec3d to, double delta)`
+- L199: `public Vec3d rotateX(float angle)`
+- L208: `public Vec3d rotateY(float angle)`
+- L217: `public Vec3d rotateZ(float angle)`
+- L226: `public static Vec3d fromPolar(Vec2f polar)`
+- L230: `public static Vec3d fromPolar(float pitch, float yaw)`
+- L238: `public Vec3d floorAlongAxes(EnumSet<Direction.Axis> axes)`
+- L245: `public double getComponentAlongAxis(Direction.Axis axis)`
+- L249: `public Vec3d withAxis(Direction.Axis axis, double value)`
+- L256: `public Vec3d offset(Direction direction, double value)`
+- L262: `public final double getX()`
+- L267: `public final double getY()`
+- L272: `public final double getZ()`
+- L276: `public Vector3f toVector3f()`
+
+## fabric/net/fabricmc/fabric/api/client/event/lifecycle/v1/ClientTickEvents.java
+
+- L44: `private ClientTickEvents()`
+
+## fabric/net/fabricmc/fabric/mixin/event/lifecycle/client/MinecraftClientMixin.java
+
+- L30: `private void onStartTick(CallbackInfo info)`
+- L35: `private void onEndTick(CallbackInfo info)`
+- L40: `private void onStopping(CallbackInfo ci)`
+- L45: `private void onStart(CallbackInfo ci)`

@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "dannys-aot",
+	"version": "1.0.0",
+	"name": "Danny's AoT",
+	"description": "Attack on Titan mod",
+	"authors": [],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/dannys-aot/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"daot.DannysAot"
+		],
+		"client": [
+			"daot.DannysAotClient"
+		]
+	},
+	"mixins": [
+		"dannys-aot.mixins.json",
+		{
+			"config": "dannys-aot.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.14.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"geckolib": ">=4.4.4"
+	}
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "path": "META-INF/MANIFEST.MF",
+    "size": 994,
+    "sha256": "184d2ad3313b6d31813559b06a890b7a5bbe9475436b99c47099e97a1ea3da15"
+  },
+  {
+    "path": "LICENSE_dannys-aot",
+    "size": 7047,
+    "sha256": "6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03"
+  },
+  {
+    "path": "assets/dannys-aot/animations/odmgear.animation.json",
+    "size": 154,
+    "sha256": "2dff0d96a739d657602ca878fd89c6b73267eda3a8732cd81199231557af1795"
+  },
+  {
+    "path": "assets/dannys-aot/animations/odmgear_item.animation.json",
+    "size": 159,
+    "sha256": "88187e7d03e58204a3740e7ded018ca85e2b4773637da1f0855eb22683b53c23"
+  },
+  {
+    "path": "assets/dannys-aot/animations/titan.animation.json",
+    "size": 7300,
+    "sha256": "5f6b10b0bb866f64e109e64172919bb8a7de19eb31e4fd861147a33ae9e0ac1f"
+  },
+  {
+    "path": "assets/dannys-aot/geo/odmgear.geo.json",
+    "size": 10723,
+    "sha256": "2ec7250f40e5b11066f6f7b3ea0739418e8877e77e68b16bfbcb9d2ae0874c42"
+  },
+  {
+    "path": "assets/dannys-aot/geo/odmgear_item.geo.json",
+    "size": 8704,
+    "sha256": "75efc49ca2d273e406f9614a0295af9d665109f05ef40c981a5057ea5f0d9868"
+  },
+  {
+    "path": "assets/dannys-aot/geo/titan.geo.json",
+    "size": 246453,
+    "sha256": "233b894bf55e48317759e552dc2e19d90ed65e7066777a4cb58752d37e65c40e"
+  },
+  {
+    "path": "assets/dannys-aot/icon.png",
+    "size": 5099,
+    "sha256": "52bce64d67ddd41ec24d19894d0cdf07fdbf47b457a1d6494fe550cd8990e33b"
+  },
+  {
+    "path": "assets/dannys-aot/lang/en_us.json",
+    "size": 369,
+    "sha256": "54e4e82d4d35682cd96a35c99620be2d95ebf937cb772264b784501153c534eb"
+  },
+  {
+    "path": "assets/dannys-aot/models/item/blade.json",
+    "size": 9518,
+    "sha256": "03e4bc287f198b2746453812445393ef291d9079796b2ead30da56d0cddf83da"
+  },
+  {
+    "path": "assets/dannys-aot/models/item/odm_gear.json",
+    "size": 1783,
+    "sha256": "c282fa5e2c301913c4ada51fef0d2de0bd8fcd2e56f5634bf6f76b82c8099876"
+  },
+  {
+    "path": "assets/dannys-aot/models/item/titan_spawn_egg.json",
+    "size": 55,
+    "sha256": "754272dac9040d7b6769a1e53011b64aee4cafa8d1d51750e6d3f62b4ca46d15"
+  },
+  {
+    "path": "assets/dannys-aot/sounds.json",
+    "size": 596,
+    "sha256": "12ac5e7c9feef24d1e84468770da6a7200642e6066b47896f71d2e7772ddb617"
+  },
+  {
+    "path": "assets/dannys-aot/sounds/gas_boost.ogg",
+    "size": 573084,
+    "sha256": "382851a0fa3c0f619a5cd4b0987b34f41a035f9824b284c2a7df5964b4427868"
+  },
+  {
+    "path": "assets/dannys-aot/sounds/hook_impact.ogg",
+    "size": 9561,
+    "sha256": "f0d35719945943f647d1a40edb1b0302496d252a3a84943994622ad1db409389"
+  },
+  {
+    "path": "assets/dannys-aot/sounds/hook_shoot_1.ogg",
+    "size": 15062,
+    "sha256": "11477dddf08f9fb0f0f6405a4f38590a7c39c495625e208643557a23fde6c417"
+  },
+  {
+    "path": "assets/dannys-aot/sounds/hook_shoot_2.ogg",
+    "size": 13126,
+    "sha256": "88c2652b18e86bddf51f04af60034228c951a4df99ba767e7362be6f1e436e1c"
+  },
+  {
+    "path": "assets/dannys-aot/sounds/odm_flight.ogg",
+    "size": 727348,
+    "sha256": "1ac4538ed6d52c599c4f3c86ad56dd91a8b087d963dbffdd789676ac48d6726a"
+  },
+  {
+    "path": "assets/dannys-aot/sounds/retract.ogg",
+    "size": 16173,
+    "sha256": "c4fff3b11db1cdbeb960d80c5846dd13d8eec13d4d8e4ed37cd94d6bc5c79321"
+  },
+  {
+    "path": "assets/dannys-aot/textures/armor/odmgear.png",
+    "size": 3580,
+    "sha256": "eed6f72d4c8fb7446690f5b0defbfb101bf3e310523c0951b94f2962af987f69"
+  },
+  {
+    "path": "assets/dannys-aot/textures/entity/titan.png",
+    "size": 544,
+    "sha256": "e411e1d84cef22505c9b44c5c4b153e2cf46bbcd22fbe67450037276f465fb78"
+  },
+  {
+    "path": "assets/dannys-aot/textures/item/blade.png",
+    "size": 2230,
+    "sha256": "d966c7f802d7e920ed2673c72324a412966097bab9507b6314e6299cd7dc08e3"
+  },
+  {
+    "path": "assets/dannys-aot/textures/item/odmgear.png",
+    "size": 2965,
+    "sha256": "a877cb0302d545ceae8c36b522078d378ce4227db6aa3128ecc5c721db27eac3"
+  },
+  {
+    "path": "client-dannys-aot-refmap.json",
+    "size": 624,
+    "sha256": "46e3efeb0876642b7e274824b015a2effe214bf82adb45eacb6568c32c8003b3"
+  },
+  {
+    "path": "dannys-aot-refmap.json",
+    "size": 306,
+    "sha256": "bbd0de5c186f0726bb7fa0b7acbd6d793e3983bc01f143956379c04229c6d6a1"
+  },
+  {
+    "path": "dannys-aot.client.mixins.json",
+    "size": 264,
+    "sha256": "c2861d04c3f20f831c525d5d8450c2e8338113fb8f20b62a71786e9428a4e7f5"
+  },
+  {
+    "path": "dannys-aot.mixins.json",
+    "size": 207,
+    "sha256": "81cb37a601fb400709c18fc375e1ffc0d55c6b431032212e9668d4c5202fdb0b"
+  },
+  {
+    "path": "daot/BladeItem.class",
+    "size": 570,
+    "sha256": "3a101bc6c5d3899329bd542052b4f812f0cfd7f301bfaac9bb84d0013c21f0e5"
+  },
+  {
+    "path": "daot/CameraTiltHandler.class",
+    "size": 3680,
+    "sha256": "b03dcb3b824c10442716363a1aa38df214f66dd8d923f17a391e670000c2d104"
+  },
+  {
+    "path": "daot/DannysAot.class",
+    "size": 6170,
+    "sha256": "a1bf13a167c1502796be25de9fcb0ac2a276d21004df82adb74b6f09c85fc547"
+  },
+  {
+    "path": "daot/DannysAotClient$1.class",
+    "size": 1927,
+    "sha256": "7ac879b55d128edca1b1ae229106db9ac46bab066e7af5a1bf447d26b6c17960"
+  },
+  {
+    "path": "daot/DannysAotClient.class",
+    "size": 4060,
+    "sha256": "656b173bb6602b62f3ddf64dad710f2ee3c8099748d3e3858feb29d685c6e22a"
+  },
+  {
+    "path": "daot/FadingLoopSound.class",
+    "size": 2068,
+    "sha256": "2ec629acda7273f5edf45df6b9ac2934ef719c52e06a287ed1fc6f6bf469d9b4"
+  },
+  {
+    "path": "daot/HookLineRenderer.class",
+    "size": 9049,
+    "sha256": "454ca109b083e9db137be9ae94be1aae325397c27f3a2b89cdd5824a62c0da56"
+  },
+  {
+    "path": "daot/HookPoint.class",
+    "size": 3073,
+    "sha256": "e48eb7492e4b7de7d673778703a71a1006c40e94eab14f2e223a1adc0f8d79e3"
+  },
+  {
+    "path": "daot/ModSounds.class",
+    "size": 1454,
+    "sha256": "3131b18c07320d54e8bd5229eb809a4515b2739f87e873c3c80825abef3ce080"
+  },
+  {
+    "path": "daot/ODMGasHUD.class",
+    "size": 6560,
+    "sha256": "51af15618ddf72455d40c7a2ddfa155175f417f1b8565a0491122aacf0faa563"
+  },
+  {
+    "path": "daot/ODMGearItem.class",
+    "size": 7294,
+    "sha256": "943acdb465973300b184e3553e8897a6bb545b72724036eea341f480e404a163"
+  },
+  {
+    "path": "daot/ODMGearItemModel.class",
+    "size": 1675,
+    "sha256": "5eb3feea17be154cf977fdc4bb2678e962c758f6ab9946e4cb3d04e7b4826f21"
+  },
+  {
+    "path": "daot/ODMGearItemRenderer.class",
+    "size": 640,
+    "sha256": "4bb464c90d59e058ccfbeb124a56b1f394ce6f561618a29a3da3cb6fd6006628"
+  },
+  {
+    "path": "daot/ODMGearModel.class",
+    "size": 1654,
+    "sha256": "94a774eaf36109b75784ff89eae80385d88ff5652548a298a330dba89ec11eb3"
+  },
+  {
+    "path": "daot/ODMGearRenderer.class",
+    "size": 626,
+    "sha256": "b08c8360b5c47965d1b7bf4bcab50af4fd168dd1b073ece3e32952148dad3155"
+  },
+  {
+    "path": "daot/ODMSoundManager.class",
+    "size": 3114,
+    "sha256": "977b32a60cdfa0417b01fd83dfc95e7c11c33357cae7278506019ef2403ea581"
+  },
+  {
+    "path": "daot/ODMTickHandler.class",
+    "size": 21194,
+    "sha256": "de0d98836b5696bdf310e48be7e0b379a6c0aec42f475cb42f8098973a575b42"
+  },
+  {
+    "path": "daot/TitanEntity.class",
+    "size": 9658,
+    "sha256": "e250641b1996391f805a96a74921247328304245847d640bd54f4c53f66d14fb"
+  },
+  {
+    "path": "daot/TitanModel.class",
+    "size": 3417,
+    "sha256": "a481b7d0a91e28eb9199774dc7a215392f666dc2ce6ed489bb6c9379bb495ee7"
+  },
+  {
+    "path": "daot/TitanNapeEntity.class",
+    "size": 5476,
+    "sha256": "1c71a0991e78f1b8772b3f38eb6bb18f8d81f69b23ebbabe34e6ab6618e6a378"
+  },
+  {
+    "path": "daot/TitanNapeRenderer.class",
+    "size": 1812,
+    "sha256": "5be4d544d72ae2d7531e48acda084a4716ccad4c93db1733492d1a0394378f83"
+  },
+  {
+    "path": "daot/TitanRenderer.class",
+    "size": 1670,
+    "sha256": "590c57f3afae8e9b2be4cec5718567c5820696e017af412fc16e99980d21b5ad"
+  },
+  {
+    "path": "daot/mixin/ExampleMixin.class",
+    "size": 852,
+    "sha256": "b4a3e98fe380f66d48326b3896715f33017cbe6d35f866e1274e6a08f5fe84b5"
+  },
+  {
+    "path": "daot/mixin/FallDamageMixin.class",
+    "size": 2533,
+    "sha256": "d791b6b7519cd1697dd6fcab67420a75ff9e9e418221d7ad4c93f5e9285cae06"
+  },
+  {
+    "path": "daot/mixin/GameRendererMixin.class",
+    "size": 1479,
+    "sha256": "4d54ddf76c80fa5702a7af8eac1a8cb1ce8ebc24fa871fec21cf9ba6dd2c34f1"
+  },
+  {
+    "path": "fabric.mod.json",
+    "size": 605,
+    "sha256": "ac7603914070f0118ea2dfbec44f64df988b232aefe679b1085b9f5f22a94dae"
+  }
+]
